@@ -338181,5 +338181,1891 @@
     "track_number": 4,
     "type": "track",
     "uri": "spotify:track:7oX8lGWfFioRsqTARB4vJT"
+  },
+  "[\"early adopted\",\"no use for me\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/05xqgrmJTVwWHpmmxtuqfs"
+          },
+          "href": "https://api.spotify.com/v1/artists/05xqgrmJTVwWHpmmxtuqfs",
+          "id": "05xqgrmJTVwWHpmmxtuqfs",
+          "name": "Early Adopted",
+          "type": "artist",
+          "uri": "spotify:artist:05xqgrmJTVwWHpmmxtuqfs"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/25f6ruGo27bpstQpG8R048"
+      },
+      "href": "https://api.spotify.com/v1/albums/25f6ruGo27bpstQpG8R048",
+      "id": "25f6ruGo27bpstQpG8R048",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27323a2ebe16366c470d6b83d13"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0223a2ebe16366c470d6b83d13"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485123a2ebe16366c470d6b83d13"
+        }
+      ],
+      "is_playable": true,
+      "name": "No Thank You, Myla",
+      "release_date": "2013-12-13",
+      "release_date_precision": "day",
+      "total_tracks": 20,
+      "type": "album",
+      "uri": "spotify:album:25f6ruGo27bpstQpG8R048"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/05xqgrmJTVwWHpmmxtuqfs"
+        },
+        "href": "https://api.spotify.com/v1/artists/05xqgrmJTVwWHpmmxtuqfs",
+        "id": "05xqgrmJTVwWHpmmxtuqfs",
+        "name": "Early Adopted",
+        "type": "artist",
+        "uri": "spotify:artist:05xqgrmJTVwWHpmmxtuqfs"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 184294,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "ushm21506677"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4I1Gb2GaxaygqLyQVpd6lD"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4I1Gb2GaxaygqLyQVpd6lD",
+    "id": "4I1Gb2GaxaygqLyQVpd6lD",
+    "is_local": false,
+    "is_playable": true,
+    "name": "No Use for Me",
+    "track_number": 11,
+    "type": "track",
+    "uri": "spotify:track:4I1Gb2GaxaygqLyQVpd6lD"
+  },
+  "[\"miles davis\",\"israel\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4"
+          },
+          "href": "https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4",
+          "id": "0kbYTNQb4Pb1rPbbaF0pT4",
+          "name": "Miles Davis",
+          "type": "artist",
+          "uri": "spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2mth0Fzczu9JHVzoaAEucl"
+      },
+      "href": "https://api.spotify.com/v1/albums/2mth0Fzczu9JHVzoaAEucl",
+      "id": "2mth0Fzczu9JHVzoaAEucl",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2731f390eeb6944bb0c26eb5a85"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e021f390eeb6944bb0c26eb5a85"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048511f390eeb6944bb0c26eb5a85"
+        }
+      ],
+      "is_playable": true,
+      "name": "The Complete Birth Of The Cool",
+      "release_date": "1998-05-19",
+      "release_date_precision": "day",
+      "total_tracks": 25,
+      "type": "album",
+      "uri": "spotify:album:2mth0Fzczu9JHVzoaAEucl"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4"
+        },
+        "href": "https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4",
+        "id": "0kbYTNQb4Pb1rPbbaF0pT4",
+        "name": "Miles Davis",
+        "type": "artist",
+        "uri": "spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 139533,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USCA29800236"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1FJeDqanj7UGxcasVNg4jV"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1FJeDqanj7UGxcasVNg4jV",
+    "id": "1FJeDqanj7UGxcasVNg4jV",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Israel - Remastered 1998",
+    "track_number": 10,
+    "type": "track",
+    "uri": "spotify:track:1FJeDqanj7UGxcasVNg4jV"
+  },
+  "[\"louis armstrong\",\"west end blues\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+          },
+          "href": "https://api.spotify.com/v1/artists/19eLuQmk9aCobbVDHc6eek",
+          "id": "19eLuQmk9aCobbVDHc6eek",
+          "name": "Louis Armstrong",
+          "type": "artist",
+          "uri": "spotify:artist:19eLuQmk9aCobbVDHc6eek"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5FxOsi0n7p8SQJaZn3Ssxv"
+      },
+      "href": "https://api.spotify.com/v1/albums/5FxOsi0n7p8SQJaZn3Ssxv",
+      "id": "5FxOsi0n7p8SQJaZn3Ssxv",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2731c0d48f34e919a81c01c8d9a"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e021c0d48f34e919a81c01c8d9a"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048511c0d48f34e919a81c01c8d9a"
+        }
+      ],
+      "is_playable": true,
+      "name": "Essence of Armstrong",
+      "release_date": "1994-01-01",
+      "release_date_precision": "day",
+      "total_tracks": 23,
+      "type": "album",
+      "uri": "spotify:album:5FxOsi0n7p8SQJaZn3Ssxv"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        },
+        "href": "https://api.spotify.com/v1/artists/19eLuQmk9aCobbVDHc6eek",
+        "id": "19eLuQmk9aCobbVDHc6eek",
+        "name": "Louis Armstrong",
+        "type": "artist",
+        "uri": "spotify:artist:19eLuQmk9aCobbVDHc6eek"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 199893,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "SEVCE2400612"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1fcHyenlOvYHnF3xMz2wDB"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1fcHyenlOvYHnF3xMz2wDB",
+    "id": "1fcHyenlOvYHnF3xMz2wDB",
+    "is_local": false,
+    "is_playable": true,
+    "name": "West End Blues",
+    "track_number": 12,
+    "type": "track",
+    "uri": "spotify:track:1fcHyenlOvYHnF3xMz2wDB"
+  },
+  "[\"toby fox\",\"home (music box)\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/57DlMWmbVIf2ssJ8QBpBau"
+          },
+          "href": "https://api.spotify.com/v1/artists/57DlMWmbVIf2ssJ8QBpBau",
+          "id": "57DlMWmbVIf2ssJ8QBpBau",
+          "name": "Toby Fox",
+          "type": "artist",
+          "uri": "spotify:artist:57DlMWmbVIf2ssJ8QBpBau"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/38IVLVR7LE9Mgj36SXkm1p"
+      },
+      "href": "https://api.spotify.com/v1/albums/38IVLVR7LE9Mgj36SXkm1p",
+      "id": "38IVLVR7LE9Mgj36SXkm1p",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27384eb923a79ba98269f0a7390"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0284eb923a79ba98269f0a7390"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485184eb923a79ba98269f0a7390"
+        }
+      ],
+      "is_playable": true,
+      "name": "UNDERTALE Soundtrack",
+      "release_date": "2015-09-15",
+      "release_date_precision": "day",
+      "total_tracks": 101,
+      "type": "album",
+      "uri": "spotify:album:38IVLVR7LE9Mgj36SXkm1p"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/57DlMWmbVIf2ssJ8QBpBau"
+        },
+        "href": "https://api.spotify.com/v1/artists/57DlMWmbVIf2ssJ8QBpBau",
+        "id": "57DlMWmbVIf2ssJ8QBpBau",
+        "name": "Toby Fox",
+        "type": "artist",
+        "uri": "spotify:artist:57DlMWmbVIf2ssJ8QBpBau"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 122892,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USE831569611"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/52nV9gIqQNKPNARbabLOWr"
+    },
+    "href": "https://api.spotify.com/v1/tracks/52nV9gIqQNKPNARbabLOWr",
+    "id": "52nV9gIqQNKPNARbabLOWr",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Home (Music Box)",
+    "track_number": 13,
+    "type": "track",
+    "uri": "spotify:track:52nV9gIqQNKPNARbabLOWr"
+  },
+  "[\"eastern rebellion\",\"it came upon a midnight clear\"]": {
+    "album": {
+      "album_type": "compilation",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+          },
+          "href": "https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of",
+          "id": "0LyfQWJT6nXafLPZqxe9Of",
+          "name": "Various Artists",
+          "type": "artist",
+          "uri": "spotify:artist:0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/02iLLB1FrzSb0V0pRqpjHS"
+      },
+      "href": "https://api.spotify.com/v1/albums/02iLLB1FrzSb0V0pRqpjHS",
+      "id": "02iLLB1FrzSb0V0pRqpjHS",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2730f1b7db7c7d917ae2ca0179d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e020f1b7db7c7d917ae2ca0179d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048510f1b7db7c7d917ae2ca0179d"
+        }
+      ],
+      "is_playable": true,
+      "name": "Hot Jazz for a Cool Night: a Jazz Christmas",
+      "release_date": "1992-01-01",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:02iLLB1FrzSb0V0pRqpjHS"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7uv1yIsEMeCPoRBmHtdLYd"
+        },
+        "href": "https://api.spotify.com/v1/artists/7uv1yIsEMeCPoRBmHtdLYd",
+        "id": "7uv1yIsEMeCPoRBmHtdLYd",
+        "name": "Eastern Rebellion",
+        "type": "artist",
+        "uri": "spotify:artist:7uv1yIsEMeCPoRBmHtdLYd"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7DCTgrI6aDK3nBRZm5RUKT"
+        },
+        "href": "https://api.spotify.com/v1/artists/7DCTgrI6aDK3nBRZm5RUKT",
+        "id": "7DCTgrI6aDK3nBRZm5RUKT",
+        "name": "Cedar Walton",
+        "type": "artist",
+        "uri": "spotify:artist:7DCTgrI6aDK3nBRZm5RUKT"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6FmHMrX0jETx6WNGzyZKRs"
+        },
+        "href": "https://api.spotify.com/v1/artists/6FmHMrX0jETx6WNGzyZKRs",
+        "id": "6FmHMrX0jETx6WNGzyZKRs",
+        "name": "Billy Higgins",
+        "type": "artist",
+        "uri": "spotify:artist:6FmHMrX0jETx6WNGzyZKRs"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1Qondy0id4ABDI62mzlCcX"
+        },
+        "href": "https://api.spotify.com/v1/artists/1Qondy0id4ABDI62mzlCcX",
+        "id": "1Qondy0id4ABDI62mzlCcX",
+        "name": "David Williams",
+        "type": "artist",
+        "uri": "spotify:artist:1Qondy0id4ABDI62mzlCcX"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/076PWAWUwxsA4D0QNWf04I"
+        },
+        "href": "https://api.spotify.com/v1/artists/076PWAWUwxsA4D0QNWf04I",
+        "id": "076PWAWUwxsA4D0QNWf04I",
+        "name": "Ralph Moore",
+        "type": "artist",
+        "uri": "spotify:artist:076PWAWUwxsA4D0QNWf04I"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 208266,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USMU10820056"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1lnsyejnmOTBbXZTsMZYSL"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1lnsyejnmOTBbXZTsMZYSL",
+    "id": "1lnsyejnmOTBbXZTsMZYSL",
+    "is_local": false,
+    "is_playable": true,
+    "name": "It Came Upon A Midnight Clear",
+    "track_number": 11,
+    "type": "track",
+    "uri": "spotify:track:1lnsyejnmOTBbXZTsMZYSL"
+  },
+  "[\"chet baker\",\"moonlight in vermont\"]": {
+    "album": {
+      "album_type": "compilation",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3rxeQlsv0Sc2nyYaZ5W71T"
+          },
+          "href": "https://api.spotify.com/v1/artists/3rxeQlsv0Sc2nyYaZ5W71T",
+          "id": "3rxeQlsv0Sc2nyYaZ5W71T",
+          "name": "Chet Baker",
+          "type": "artist",
+          "uri": "spotify:artist:3rxeQlsv0Sc2nyYaZ5W71T"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/04Fc4mXiG39cAa7JvcyuhC"
+      },
+      "href": "https://api.spotify.com/v1/albums/04Fc4mXiG39cAa7JvcyuhC",
+      "id": "04Fc4mXiG39cAa7JvcyuhC",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2734ca9914b276cfc59d21e87b1"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e024ca9914b276cfc59d21e87b1"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048514ca9914b276cfc59d21e87b1"
+        }
+      ],
+      "is_playable": true,
+      "name": "The Very Best Of Chet Baker",
+      "release_date": "2012-01-01",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:04Fc4mXiG39cAa7JvcyuhC"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3rxeQlsv0Sc2nyYaZ5W71T"
+        },
+        "href": "https://api.spotify.com/v1/artists/3rxeQlsv0Sc2nyYaZ5W71T",
+        "id": "3rxeQlsv0Sc2nyYaZ5W71T",
+        "name": "Chet Baker",
+        "type": "artist",
+        "uri": "spotify:artist:3rxeQlsv0Sc2nyYaZ5W71T"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 249626,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USFI85300003"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4p6upktU3Ms5LiFuwzXAV3"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4p6upktU3Ms5LiFuwzXAV3",
+    "id": "4p6upktU3Ms5LiFuwzXAV3",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Moonlight In Vermont",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:4p6upktU3Ms5LiFuwzXAV3"
+  },
+  "[\"lester young\",\"there will never be another you\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/05E3NBxNMdnrPtxF9oraJm"
+          },
+          "href": "https://api.spotify.com/v1/artists/05E3NBxNMdnrPtxF9oraJm",
+          "id": "05E3NBxNMdnrPtxF9oraJm",
+          "name": "Lester Young",
+          "type": "artist",
+          "uri": "spotify:artist:05E3NBxNMdnrPtxF9oraJm"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0ldU0QJm31y0d6f57R1G2A"
+          },
+          "href": "https://api.spotify.com/v1/artists/0ldU0QJm31y0d6f57R1G2A",
+          "id": "0ldU0QJm31y0d6f57R1G2A",
+          "name": "Oscar Peterson Trio",
+          "type": "artist",
+          "uri": "spotify:artist:0ldU0QJm31y0d6f57R1G2A"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4LT6FAMWGSf3qpPn3Wdyh1"
+      },
+      "href": "https://api.spotify.com/v1/albums/4LT6FAMWGSf3qpPn3Wdyh1",
+      "id": "4LT6FAMWGSf3qpPn3Wdyh1",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273607d6ce9d91f2d500d979356"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02607d6ce9d91f2d500d979356"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851607d6ce9d91f2d500d979356"
+        }
+      ],
+      "is_playable": true,
+      "name": "Lester Young With The Oscar Peterson Trio",
+      "release_date": "1997-01-01",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:4LT6FAMWGSf3qpPn3Wdyh1"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/05E3NBxNMdnrPtxF9oraJm"
+        },
+        "href": "https://api.spotify.com/v1/artists/05E3NBxNMdnrPtxF9oraJm",
+        "id": "05E3NBxNMdnrPtxF9oraJm",
+        "name": "Lester Young",
+        "type": "artist",
+        "uri": "spotify:artist:05E3NBxNMdnrPtxF9oraJm"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0ldU0QJm31y0d6f57R1G2A"
+        },
+        "href": "https://api.spotify.com/v1/artists/0ldU0QJm31y0d6f57R1G2A",
+        "id": "0ldU0QJm31y0d6f57R1G2A",
+        "name": "Oscar Peterson Trio",
+        "type": "artist",
+        "uri": "spotify:artist:0ldU0QJm31y0d6f57R1G2A"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 208468,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USPR35252010"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5uQkJU8FDt9srkxKfKRiBN"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5uQkJU8FDt9srkxKfKRiBN",
+    "id": "5uQkJU8FDt9srkxKfKRiBN",
+    "is_local": false,
+    "is_playable": true,
+    "name": "There Will Never Be Another You",
+    "track_number": 6,
+    "type": "track",
+    "uri": "spotify:track:5uQkJU8FDt9srkxKfKRiBN"
+  },
+  "[\"onerepublic\",\"counting stars\"]": {
+    "album": {
+      "album_type": "compilation",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+          },
+          "href": "https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of",
+          "id": "0LyfQWJT6nXafLPZqxe9Of",
+          "name": "Various Artists",
+          "type": "artist",
+          "uri": "spotify:artist:0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/7yVuoOS0uP3pxJwXhDhQWe"
+      },
+      "href": "https://api.spotify.com/v1/albums/7yVuoOS0uP3pxJwXhDhQWe",
+      "id": "7yVuoOS0uP3pxJwXhDhQWe",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273173f9028e8ce2d567179981b"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02173f9028e8ce2d567179981b"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851173f9028e8ce2d567179981b"
+        }
+      ],
+      "is_playable": true,
+      "name": "Liburan Bareng",
+      "release_date": "2020-11-20",
+      "release_date_precision": "day",
+      "total_tracks": 18,
+      "type": "album",
+      "uri": "spotify:album:7yVuoOS0uP3pxJwXhDhQWe"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ"
+        },
+        "href": "https://api.spotify.com/v1/artists/5Pwc4xIPtQLFEnJriah9YJ",
+        "id": "5Pwc4xIPtQLFEnJriah9YJ",
+        "name": "OneRepublic",
+        "type": "artist",
+        "uri": "spotify:artist:5Pwc4xIPtQLFEnJriah9YJ"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 256760,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USUM71301306"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2sth2ALOo2vSkFyZ3RNJKj"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2sth2ALOo2vSkFyZ3RNJKj",
+    "id": "2sth2ALOo2vSkFyZ3RNJKj",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Counting Stars",
+    "track_number": 16,
+    "type": "track",
+    "uri": "spotify:track:2sth2ALOo2vSkFyZ3RNJKj"
+  },
+  "[\"the chainsmokers\",\"paris\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+          },
+          "href": "https://api.spotify.com/v1/artists/69GGBxA162lTqCwzJG5jLp",
+          "id": "69GGBxA162lTqCwzJG5jLp",
+          "name": "The Chainsmokers",
+          "type": "artist",
+          "uri": "spotify:artist:69GGBxA162lTqCwzJG5jLp"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4JPguzRps3kuWDD5GS6oXr"
+      },
+      "href": "https://api.spotify.com/v1/albums/4JPguzRps3kuWDD5GS6oXr",
+      "id": "4JPguzRps3kuWDD5GS6oXr",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2730c13d3d5a503c84fcc60ae94"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e020c13d3d5a503c84fcc60ae94"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048510c13d3d5a503c84fcc60ae94"
+        }
+      ],
+      "is_playable": true,
+      "name": "Memories...Do Not Open",
+      "release_date": "2017-04-07",
+      "release_date_precision": "day",
+      "total_tracks": 12,
+      "type": "album",
+      "uri": "spotify:album:4JPguzRps3kuWDD5GS6oXr"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        },
+        "href": "https://api.spotify.com/v1/artists/69GGBxA162lTqCwzJG5jLp",
+        "id": "69GGBxA162lTqCwzJG5jLp",
+        "name": "The Chainsmokers",
+        "type": "artist",
+        "uri": "spotify:artist:69GGBxA162lTqCwzJG5jLp"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 221506,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USQX91603031"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/72jbDTw1piOOj770jWNeaG"
+    },
+    "href": "https://api.spotify.com/v1/tracks/72jbDTw1piOOj770jWNeaG",
+    "id": "72jbDTw1piOOj770jWNeaG",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Paris",
+    "track_number": 8,
+    "type": "track",
+    "uri": "spotify:track:72jbDTw1piOOj770jWNeaG"
+  },
+  "[\"kelly bailey\",\"triple entanglement\"]": null,
+  "[\"oscar rocchi\",\"tattile\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/6VwqpmvzSVYFSpyrmGRxGZ"
+          },
+          "href": "https://api.spotify.com/v1/artists/6VwqpmvzSVYFSpyrmGRxGZ",
+          "id": "6VwqpmvzSVYFSpyrmGRxGZ",
+          "name": "Oscar Rocchi",
+          "type": "artist",
+          "uri": "spotify:artist:6VwqpmvzSVYFSpyrmGRxGZ"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/76c2k51Rz2nrLGVEWv0c8U"
+          },
+          "href": "https://api.spotify.com/v1/artists/76c2k51Rz2nrLGVEWv0c8U",
+          "id": "76c2k51Rz2nrLGVEWv0c8U",
+          "name": "Franco Godi",
+          "type": "artist",
+          "uri": "spotify:artist:76c2k51Rz2nrLGVEWv0c8U"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3cmvj9G3xavS1PNEbdtgBr"
+      },
+      "href": "https://api.spotify.com/v1/albums/3cmvj9G3xavS1PNEbdtgBr",
+      "id": "3cmvj9G3xavS1PNEbdtgBr",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273df7fa56c73eaebaf85575e27"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02df7fa56c73eaebaf85575e27"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851df7fa56c73eaebaf85575e27"
+        }
+      ],
+      "is_playable": true,
+      "name": "Pop-Paraphrenia",
+      "release_date": "1972-01-01",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:3cmvj9G3xavS1PNEbdtgBr"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6VwqpmvzSVYFSpyrmGRxGZ"
+        },
+        "href": "https://api.spotify.com/v1/artists/6VwqpmvzSVYFSpyrmGRxGZ",
+        "id": "6VwqpmvzSVYFSpyrmGRxGZ",
+        "name": "Oscar Rocchi",
+        "type": "artist",
+        "uri": "spotify:artist:6VwqpmvzSVYFSpyrmGRxGZ"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/76c2k51Rz2nrLGVEWv0c8U"
+        },
+        "href": "https://api.spotify.com/v1/artists/76c2k51Rz2nrLGVEWv0c8U",
+        "id": "76c2k51Rz2nrLGVEWv0c8U",
+        "name": "Franco Godi",
+        "type": "artist",
+        "uri": "spotify:artist:76c2k51Rz2nrLGVEWv0c8U"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 161938,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "ITZFU1700405"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3WnvHYQ1OmiNtu1oOkmc2k"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3WnvHYQ1OmiNtu1oOkmc2k",
+    "id": "3WnvHYQ1OmiNtu1oOkmc2k",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Tattile",
+    "track_number": 4,
+    "type": "track",
+    "uri": "spotify:track:3WnvHYQ1OmiNtu1oOkmc2k"
+  },
+  "[\"jonathan frost\",\"frosty evening waltz\"]": {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0PVSPOYn9HjFfLG1f75rgS"
+          },
+          "href": "https://api.spotify.com/v1/artists/0PVSPOYn9HjFfLG1f75rgS",
+          "id": "0PVSPOYn9HjFfLG1f75rgS",
+          "name": "Jonathan Frost",
+          "type": "artist",
+          "uri": "spotify:artist:0PVSPOYn9HjFfLG1f75rgS"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4noS1xNy3Na50wjuEMKZti"
+      },
+      "href": "https://api.spotify.com/v1/albums/4noS1xNy3Na50wjuEMKZti",
+      "id": "4noS1xNy3Na50wjuEMKZti",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273870174eb2218ce6334932674"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02870174eb2218ce6334932674"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851870174eb2218ce6334932674"
+        }
+      ],
+      "is_playable": true,
+      "name": "Frosty Evening Waltz",
+      "release_date": "2024-12-06",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:4noS1xNy3Na50wjuEMKZti"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0PVSPOYn9HjFfLG1f75rgS"
+        },
+        "href": "https://api.spotify.com/v1/artists/0PVSPOYn9HjFfLG1f75rgS",
+        "id": "0PVSPOYn9HjFfLG1f75rgS",
+        "name": "Jonathan Frost",
+        "type": "artist",
+        "uri": "spotify:artist:0PVSPOYn9HjFfLG1f75rgS"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 117000,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "SE69N2415020"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/7g8u89R9JiAPZtOOKlRgmg"
+    },
+    "href": "https://api.spotify.com/v1/tracks/7g8u89R9JiAPZtOOKlRgmg",
+    "id": "7g8u89R9JiAPZtOOKlRgmg",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Frosty Evening Waltz",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:7g8u89R9JiAPZtOOKlRgmg"
+  },
+  "[\"charlie puth\",\"one call away\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
+          },
+          "href": "https://api.spotify.com/v1/artists/6VuMaDnrHyPL1p4EHjYLi7",
+          "id": "6VuMaDnrHyPL1p4EHjYLi7",
+          "name": "Charlie Puth",
+          "type": "artist",
+          "uri": "spotify:artist:6VuMaDnrHyPL1p4EHjYLi7"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1OSzM1OWqtTnmIJJQpn62Q"
+      },
+      "href": "https://api.spotify.com/v1/albums/1OSzM1OWqtTnmIJJQpn62Q",
+      "id": "1OSzM1OWqtTnmIJJQpn62Q",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27379ea6a5f1580c0e5aded18e9"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0279ea6a5f1580c0e5aded18e9"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485179ea6a5f1580c0e5aded18e9"
+        }
+      ],
+      "is_playable": true,
+      "name": "Nine Track Mind (Deluxe Edition)",
+      "release_date": "2016-11-11",
+      "release_date_precision": "day",
+      "total_tracks": 15,
+      "type": "album",
+      "uri": "spotify:album:1OSzM1OWqtTnmIJJQpn62Q"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
+        },
+        "href": "https://api.spotify.com/v1/artists/6VuMaDnrHyPL1p4EHjYLi7",
+        "id": "6VuMaDnrHyPL1p4EHjYLi7",
+        "name": "Charlie Puth",
+        "type": "artist",
+        "uri": "spotify:artist:6VuMaDnrHyPL1p4EHjYLi7"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 194453,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USAT21502703"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/19f9roe77Hen23e6vJ1iBN"
+    },
+    "href": "https://api.spotify.com/v1/tracks/19f9roe77Hen23e6vJ1iBN",
+    "id": "19f9roe77Hen23e6vJ1iBN",
+    "is_local": false,
+    "is_playable": true,
+    "name": "One Call Away",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:19f9roe77Hen23e6vJ1iBN"
+  },
+  "[\"early adopted\",\"the florist\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/05xqgrmJTVwWHpmmxtuqfs"
+          },
+          "href": "https://api.spotify.com/v1/artists/05xqgrmJTVwWHpmmxtuqfs",
+          "id": "05xqgrmJTVwWHpmmxtuqfs",
+          "name": "Early Adopted",
+          "type": "artist",
+          "uri": "spotify:artist:05xqgrmJTVwWHpmmxtuqfs"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6mGgTlVsGAjzSoc3yYZIUy"
+      },
+      "href": "https://api.spotify.com/v1/albums/6mGgTlVsGAjzSoc3yYZIUy",
+      "id": "6mGgTlVsGAjzSoc3yYZIUy",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273a585ce58b1bc5fa22485ec0f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02a585ce58b1bc5fa22485ec0f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851a585ce58b1bc5fa22485ec0f"
+        }
+      ],
+      "is_playable": true,
+      "name": "Let's Be Honest",
+      "release_date": "2009-06-02",
+      "release_date_precision": "day",
+      "total_tracks": 17,
+      "type": "album",
+      "uri": "spotify:album:6mGgTlVsGAjzSoc3yYZIUy"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/05xqgrmJTVwWHpmmxtuqfs"
+        },
+        "href": "https://api.spotify.com/v1/artists/05xqgrmJTVwWHpmmxtuqfs",
+        "id": "05xqgrmJTVwWHpmmxtuqfs",
+        "name": "Early Adopted",
+        "type": "artist",
+        "uri": "spotify:artist:05xqgrmJTVwWHpmmxtuqfs"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 280425,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USQY50933131"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3adfZ18nnnc52gLxsrk0zF"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3adfZ18nnnc52gLxsrk0zF",
+    "id": "3adfZ18nnnc52gLxsrk0zF",
+    "is_local": false,
+    "is_playable": true,
+    "name": "The Florist",
+    "track_number": 15,
+    "type": "track",
+    "uri": "spotify:track:3adfZ18nnnc52gLxsrk0zF"
+  },
+  "[\"tokyo police club\",\"south side\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3wyfo3svXNWnszGAEVey11"
+          },
+          "href": "https://api.spotify.com/v1/artists/3wyfo3svXNWnszGAEVey11",
+          "id": "3wyfo3svXNWnszGAEVey11",
+          "name": "Tokyo Police Club",
+          "type": "artist",
+          "uri": "spotify:artist:3wyfo3svXNWnszGAEVey11"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/01cytUn0F5av2ru0oVCS5y"
+      },
+      "href": "https://api.spotify.com/v1/albums/01cytUn0F5av2ru0oVCS5y",
+      "id": "01cytUn0F5av2ru0oVCS5y",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27327172c9b96b44bbce46e3271"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0227172c9b96b44bbce46e3271"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485127172c9b96b44bbce46e3271"
+        }
+      ],
+      "is_playable": true,
+      "name": "10x10x10",
+      "release_date": "2011-10-10",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:01cytUn0F5av2ru0oVCS5y"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3wyfo3svXNWnszGAEVey11"
+        },
+        "href": "https://api.spotify.com/v1/artists/3wyfo3svXNWnszGAEVey11",
+        "id": "3wyfo3svXNWnszGAEVey11",
+        "name": "Tokyo Police Club",
+        "type": "artist",
+        "uri": "spotify:artist:3wyfo3svXNWnszGAEVey11"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/614mjheHAvHbkjRUfU4o6w"
+        },
+        "href": "https://api.spotify.com/v1/artists/614mjheHAvHbkjRUfU4o6w",
+        "id": "614mjheHAvHbkjRUfU4o6w",
+        "name": "Morgon Kibby",
+        "type": "artist",
+        "uri": "spotify:artist:614mjheHAvHbkjRUfU4o6w"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 203912,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USQE91100190"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/7ggRhVQ76GzpERQ1WfP4SB"
+    },
+    "href": "https://api.spotify.com/v1/tracks/7ggRhVQ76GzpERQ1WfP4SB",
+    "id": "7ggRhVQ76GzpERQ1WfP4SB",
+    "is_local": false,
+    "is_playable": true,
+    "name": "South Side",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:7ggRhVQ76GzpERQ1WfP4SB"
+  },
+  "[\"nxworries\",\"everybody gets down\"]": {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/6PEMFpe3PTOksdV4ZXUpbE"
+          },
+          "href": "https://api.spotify.com/v1/artists/6PEMFpe3PTOksdV4ZXUpbE",
+          "id": "6PEMFpe3PTOksdV4ZXUpbE",
+          "name": "NxWorries",
+          "type": "artist",
+          "uri": "spotify:artist:6PEMFpe3PTOksdV4ZXUpbE"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/17Zu03OgBVxgLxWmRUyNOJ"
+          },
+          "href": "https://api.spotify.com/v1/artists/17Zu03OgBVxgLxWmRUyNOJ",
+          "id": "17Zu03OgBVxgLxWmRUyNOJ",
+          "name": "Knxwledge",
+          "type": "artist",
+          "uri": "spotify:artist:17Zu03OgBVxgLxWmRUyNOJ"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa"
+          },
+          "href": "https://api.spotify.com/v1/artists/3jK9MiCrA42lLAdMGUZpwa",
+          "id": "3jK9MiCrA42lLAdMGUZpwa",
+          "name": "Anderson .Paak",
+          "type": "artist",
+          "uri": "spotify:artist:3jK9MiCrA42lLAdMGUZpwa"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2itGQCqttw47maPiLdncOM"
+      },
+      "href": "https://api.spotify.com/v1/albums/2itGQCqttw47maPiLdncOM",
+      "id": "2itGQCqttw47maPiLdncOM",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273705beb458af38ba2e43a74ea"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02705beb458af38ba2e43a74ea"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851705beb458af38ba2e43a74ea"
+        }
+      ],
+      "is_playable": true,
+      "name": "Everybody Gets Down",
+      "release_date": "2025-05-12",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:2itGQCqttw47maPiLdncOM"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6PEMFpe3PTOksdV4ZXUpbE"
+        },
+        "href": "https://api.spotify.com/v1/artists/6PEMFpe3PTOksdV4ZXUpbE",
+        "id": "6PEMFpe3PTOksdV4ZXUpbE",
+        "name": "NxWorries",
+        "type": "artist",
+        "uri": "spotify:artist:6PEMFpe3PTOksdV4ZXUpbE"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/17Zu03OgBVxgLxWmRUyNOJ"
+        },
+        "href": "https://api.spotify.com/v1/artists/17Zu03OgBVxgLxWmRUyNOJ",
+        "id": "17Zu03OgBVxgLxWmRUyNOJ",
+        "name": "Knxwledge",
+        "type": "artist",
+        "uri": "spotify:artist:17Zu03OgBVxgLxWmRUyNOJ"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa"
+        },
+        "href": "https://api.spotify.com/v1/artists/3jK9MiCrA42lLAdMGUZpwa",
+        "id": "3jK9MiCrA42lLAdMGUZpwa",
+        "name": "Anderson .Paak",
+        "type": "artist",
+        "uri": "spotify:artist:3jK9MiCrA42lLAdMGUZpwa"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 161093,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "US2S72400059"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0Z3YRaL0NvDgPdhTQTnqip"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0Z3YRaL0NvDgPdhTQTnqip",
+    "id": "0Z3YRaL0NvDgPdhTQTnqip",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Everybody Gets Down",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0Z3YRaL0NvDgPdhTQTnqip"
+  },
+  "[\"infadels\",\"love like semtex\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1Mov2BSxA5bgnxr6lkEoIl"
+          },
+          "href": "https://api.spotify.com/v1/artists/1Mov2BSxA5bgnxr6lkEoIl",
+          "id": "1Mov2BSxA5bgnxr6lkEoIl",
+          "name": "Infadels",
+          "type": "artist",
+          "uri": "spotify:artist:1Mov2BSxA5bgnxr6lkEoIl"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6KY0bI0lYVRTVTWpBa362E"
+      },
+      "href": "https://api.spotify.com/v1/albums/6KY0bI0lYVRTVTWpBa362E",
+      "id": "6KY0bI0lYVRTVTWpBa362E",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27347e3206446e07be70715af1d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0247e3206446e07be70715af1d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485147e3206446e07be70715af1d"
+        }
+      ],
+      "is_playable": true,
+      "name": "We Are Not the Infadels (10 Year Anniversary Edition)",
+      "release_date": "2016-11-18",
+      "release_date_precision": "day",
+      "total_tracks": 45,
+      "type": "album",
+      "uri": "spotify:album:6KY0bI0lYVRTVTWpBa362E"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1Mov2BSxA5bgnxr6lkEoIl"
+        },
+        "href": "https://api.spotify.com/v1/artists/1Mov2BSxA5bgnxr6lkEoIl",
+        "id": "1Mov2BSxA5bgnxr6lkEoIl",
+        "name": "Infadels",
+        "type": "artist",
+        "uri": "spotify:artist:1Mov2BSxA5bgnxr6lkEoIl"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 227277,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "GBCFC0500081"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5vEwxJt60nbmz3VYdIpdeM"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5vEwxJt60nbmz3VYdIpdeM",
+    "id": "5vEwxJt60nbmz3VYdIpdeM",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Love Like Semtex",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5vEwxJt60nbmz3VYdIpdeM"
+  },
+  "[\"jack wall\",\"future wars\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0ttsFiIQxBWmfS1JPgTZ6o"
+          },
+          "href": "https://api.spotify.com/v1/artists/0ttsFiIQxBWmfS1JPgTZ6o",
+          "id": "0ttsFiIQxBWmfS1JPgTZ6o",
+          "name": "Jack Wall",
+          "type": "artist",
+          "uri": "spotify:artist:0ttsFiIQxBWmfS1JPgTZ6o"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5Ktys9SYMY2DeqyhGLzQBn"
+      },
+      "href": "https://api.spotify.com/v1/albums/5Ktys9SYMY2DeqyhGLzQBn",
+      "id": "5Ktys9SYMY2DeqyhGLzQBn",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273bb8639d1374637e0c6b47edb"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02bb8639d1374637e0c6b47edb"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851bb8639d1374637e0c6b47edb"
+        }
+      ],
+      "is_playable": true,
+      "name": "Call of Duty Black Ops II (Original Game Soundtrack)",
+      "release_date": "2012-11-13",
+      "release_date_precision": "day",
+      "total_tracks": 49,
+      "type": "album",
+      "uri": "spotify:album:5Ktys9SYMY2DeqyhGLzQBn"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0ttsFiIQxBWmfS1JPgTZ6o"
+        },
+        "href": "https://api.spotify.com/v1/artists/0ttsFiIQxBWmfS1JPgTZ6o",
+        "id": "0ttsFiIQxBWmfS1JPgTZ6o",
+        "name": "Jack Wall",
+        "type": "artist",
+        "uri": "spotify:artist:0ttsFiIQxBWmfS1JPgTZ6o"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 304458,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USA2P1272727"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3zHe6RBiqaTpIvVA8B0kCJ"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3zHe6RBiqaTpIvVA8B0kCJ",
+    "id": "3zHe6RBiqaTpIvVA8B0kCJ",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Future Wars",
+    "track_number": 8,
+    "type": "track",
+    "uri": "spotify:track:3zHe6RBiqaTpIvVA8B0kCJ"
+  },
+  "[\"vince guaraldi quartet\",\"cast your fate to the wind\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4nwfex2SayCoElX0irUGEO"
+          },
+          "href": "https://api.spotify.com/v1/artists/4nwfex2SayCoElX0irUGEO",
+          "id": "4nwfex2SayCoElX0irUGEO",
+          "name": "Vince Guaraldi Quartet",
+          "type": "artist",
+          "uri": "spotify:artist:4nwfex2SayCoElX0irUGEO"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3dYjyOyQdv4D6miYq4NLIa"
+      },
+      "href": "https://api.spotify.com/v1/albums/3dYjyOyQdv4D6miYq4NLIa",
+      "id": "3dYjyOyQdv4D6miYq4NLIa",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27388f4742713b5c6dd472b627e"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0288f4742713b5c6dd472b627e"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485188f4742713b5c6dd472b627e"
+        }
+      ],
+      "is_playable": true,
+      "name": "An Afternoon with the \"Vince Guaraldi Quartet\"",
+      "release_date": "2011-11-30",
+      "release_date_precision": "day",
+      "total_tracks": 9,
+      "type": "album",
+      "uri": "spotify:album:3dYjyOyQdv4D6miYq4NLIa"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4nwfex2SayCoElX0irUGEO"
+        },
+        "href": "https://api.spotify.com/v1/artists/4nwfex2SayCoElX0irUGEO",
+        "id": "4nwfex2SayCoElX0irUGEO",
+        "name": "Vince Guaraldi Quartet",
+        "type": "artist",
+        "uri": "spotify:artist:4nwfex2SayCoElX0irUGEO"
+      }
+    ],
+    "disc_number": 2,
+    "duration_ms": 490560,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "ushm91188437"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4C4lEptzI1p5CbMLAk6TGQ"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4C4lEptzI1p5CbMLAk6TGQ",
+    "id": "4C4lEptzI1p5CbMLAk6TGQ",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Cast your fate to the wind",
+    "track_number": 5,
+    "type": "track",
+    "uri": "spotify:track:4C4lEptzI1p5CbMLAk6TGQ"
+  },
+  "[\"fort minor\",\"believe me (feat. bobo & styles of beyond)\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/7dWYWUbO68rXJOcyA7SpJk"
+          },
+          "href": "https://api.spotify.com/v1/artists/7dWYWUbO68rXJOcyA7SpJk",
+          "id": "7dWYWUbO68rXJOcyA7SpJk",
+          "name": "Fort Minor",
+          "type": "artist",
+          "uri": "spotify:artist:7dWYWUbO68rXJOcyA7SpJk"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/6xBZgSMsnKVmaAxzWEwMSD"
+          },
+          "href": "https://api.spotify.com/v1/artists/6xBZgSMsnKVmaAxzWEwMSD",
+          "id": "6xBZgSMsnKVmaAxzWEwMSD",
+          "name": "Mike Shinoda",
+          "type": "artist",
+          "uri": "spotify:artist:6xBZgSMsnKVmaAxzWEwMSD"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1rKm9mmLsFu0Dt9agiSLbw"
+      },
+      "href": "https://api.spotify.com/v1/albums/1rKm9mmLsFu0Dt9agiSLbw",
+      "id": "1rKm9mmLsFu0Dt9agiSLbw",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273c5454d7ff89392760678c491"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02c5454d7ff89392760678c491"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851c5454d7ff89392760678c491"
+        }
+      ],
+      "is_playable": true,
+      "name": "The Rising Tied (Deluxe Edition)",
+      "release_date": "2005",
+      "release_date_precision": "year",
+      "total_tracks": 20,
+      "type": "album",
+      "uri": "spotify:album:1rKm9mmLsFu0Dt9agiSLbw"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7dWYWUbO68rXJOcyA7SpJk"
+        },
+        "href": "https://api.spotify.com/v1/artists/7dWYWUbO68rXJOcyA7SpJk",
+        "id": "7dWYWUbO68rXJOcyA7SpJk",
+        "name": "Fort Minor",
+        "type": "artist",
+        "uri": "spotify:artist:7dWYWUbO68rXJOcyA7SpJk"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1XCn2vDcXwQKlGOPfvLaxM"
+        },
+        "href": "https://api.spotify.com/v1/artists/1XCn2vDcXwQKlGOPfvLaxM",
+        "id": "1XCn2vDcXwQKlGOPfvLaxM",
+        "name": "Bobo",
+        "type": "artist",
+        "uri": "spotify:artist:1XCn2vDcXwQKlGOPfvLaxM"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5bf6yYgHODBW5EreBZshpX"
+        },
+        "href": "https://api.spotify.com/v1/artists/5bf6yYgHODBW5EreBZshpX",
+        "id": "5bf6yYgHODBW5EreBZshpX",
+        "name": "Styles Of Beyond",
+        "type": "artist",
+        "uri": "spotify:artist:5bf6yYgHODBW5EreBZshpX"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 222960,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USWB10504335"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0XFQHYTpmqCsrBk1gEHxST"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0XFQHYTpmqCsrBk1gEHxST",
+    "id": "0XFQHYTpmqCsrBk1gEHxST",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Believe Me (feat. Bobo & Styles of Beyond)",
+    "track_number": 10,
+    "type": "track",
+    "uri": "spotify:track:0XFQHYTpmqCsrBk1gEHxST"
+  },
+  "[\"sofia isella\",\"star v\"]": {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/40Aif8AfzbNGA2s52ESEE2"
+          },
+          "href": "https://api.spotify.com/v1/artists/40Aif8AfzbNGA2s52ESEE2",
+          "id": "40Aif8AfzbNGA2s52ESEE2",
+          "name": "SOFIA ISELLA",
+          "type": "artist",
+          "uri": "spotify:artist:40Aif8AfzbNGA2s52ESEE2"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2QlGlvLUEon9SaUGNj78cy"
+      },
+      "href": "https://api.spotify.com/v1/albums/2QlGlvLUEon9SaUGNj78cy",
+      "id": "2QlGlvLUEon9SaUGNj78cy",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273c140226d844ce61e8e7f2fb4"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02c140226d844ce61e8e7f2fb4"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851c140226d844ce61e8e7f2fb4"
+        }
+      ],
+      "is_playable": true,
+      "name": "Something is a shell .",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 6,
+      "type": "album",
+      "uri": "spotify:album:2QlGlvLUEon9SaUGNj78cy"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/40Aif8AfzbNGA2s52ESEE2"
+        },
+        "href": "https://api.spotify.com/v1/artists/40Aif8AfzbNGA2s52ESEE2",
+        "id": "40Aif8AfzbNGA2s52ESEE2",
+        "name": "SOFIA ISELLA",
+        "type": "artist",
+        "uri": "spotify:artist:40Aif8AfzbNGA2s52ESEE2"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 227521,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QT6622658800"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3Wo5cXSG9DdFkbYruZgBmh"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3Wo5cXSG9DdFkbYruZgBmh",
+    "id": "3Wo5cXSG9DdFkbYruZgBmh",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Star v",
+    "track_number": 3,
+    "type": "track",
+    "uri": "spotify:track:3Wo5cXSG9DdFkbYruZgBmh"
+  },
+  "[\"vince guaraldi quartet\",\"going out of my head\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4nwfex2SayCoElX0irUGEO"
+          },
+          "href": "https://api.spotify.com/v1/artists/4nwfex2SayCoElX0irUGEO",
+          "id": "4nwfex2SayCoElX0irUGEO",
+          "name": "Vince Guaraldi Quartet",
+          "type": "artist",
+          "uri": "spotify:artist:4nwfex2SayCoElX0irUGEO"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3dYjyOyQdv4D6miYq4NLIa"
+      },
+      "href": "https://api.spotify.com/v1/albums/3dYjyOyQdv4D6miYq4NLIa",
+      "id": "3dYjyOyQdv4D6miYq4NLIa",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27388f4742713b5c6dd472b627e"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0288f4742713b5c6dd472b627e"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485188f4742713b5c6dd472b627e"
+        }
+      ],
+      "is_playable": true,
+      "name": "An Afternoon with the \"Vince Guaraldi Quartet\"",
+      "release_date": "2011-11-30",
+      "release_date_precision": "day",
+      "total_tracks": 9,
+      "type": "album",
+      "uri": "spotify:album:3dYjyOyQdv4D6miYq4NLIa"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4nwfex2SayCoElX0irUGEO"
+        },
+        "href": "https://api.spotify.com/v1/artists/4nwfex2SayCoElX0irUGEO",
+        "id": "4nwfex2SayCoElX0irUGEO",
+        "name": "Vince Guaraldi Quartet",
+        "type": "artist",
+        "uri": "spotify:artist:4nwfex2SayCoElX0irUGEO"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 626666,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "ushm91188430"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/100APeIlS9IlLulkWY1wDv"
+    },
+    "href": "https://api.spotify.com/v1/tracks/100APeIlS9IlLulkWY1wDv",
+    "id": "100APeIlS9IlLulkWY1wDv",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Going out of my head",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:100APeIlS9IlLulkWY1wDv"
+  },
+  "[\"greydon square\",\"dopamine notes\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4ew79B4SqevHGtYGR9bY0t"
+          },
+          "href": "https://api.spotify.com/v1/artists/4ew79B4SqevHGtYGR9bY0t",
+          "id": "4ew79B4SqevHGtYGR9bY0t",
+          "name": "Greydon Square",
+          "type": "artist",
+          "uri": "spotify:artist:4ew79B4SqevHGtYGR9bY0t"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/7GsYtlXtoXRS0OJYRS1XSI"
+      },
+      "href": "https://api.spotify.com/v1/albums/7GsYtlXtoXRS0OJYRS1XSI",
+      "id": "7GsYtlXtoXRS0OJYRS1XSI",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2736344cc031944d5acd0cbc60e"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e026344cc031944d5acd0cbc60e"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048516344cc031944d5acd0cbc60e"
+        }
+      ],
+      "is_playable": true,
+      "name": "Type II : The Mandelbrot Set",
+      "release_date": "2012-10-16",
+      "release_date_precision": "day",
+      "total_tracks": 22,
+      "type": "album",
+      "uri": "spotify:album:7GsYtlXtoXRS0OJYRS1XSI"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4ew79B4SqevHGtYGR9bY0t"
+        },
+        "href": "https://api.spotify.com/v1/artists/4ew79B4SqevHGtYGR9bY0t",
+        "id": "4ew79B4SqevHGtYGR9bY0t",
+        "name": "Greydon Square",
+        "type": "artist",
+        "uri": "spotify:artist:4ew79B4SqevHGtYGR9bY0t"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 205110,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "TCABJ1211710"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2tWfr2p0KZhSleXqdfCtWH"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2tWfr2p0KZhSleXqdfCtWH",
+    "id": "2tWfr2p0KZhSleXqdfCtWH",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Dopamine Notes",
+    "track_number": 11,
+    "type": "track",
+    "uri": "spotify:track:2tWfr2p0KZhSleXqdfCtWH"
+  },
+  "[\"emergence quartet\",\"deck the halls\"]": {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0VzjGHBEq1AjqXabKQIRUm"
+          },
+          "href": "https://api.spotify.com/v1/artists/0VzjGHBEq1AjqXabKQIRUm",
+          "id": "0VzjGHBEq1AjqXabKQIRUm",
+          "name": "Emergence Quartet",
+          "type": "artist",
+          "uri": "spotify:artist:0VzjGHBEq1AjqXabKQIRUm"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4DcdY0VS9CsG0BIyFK1hbU"
+      },
+      "href": "https://api.spotify.com/v1/albums/4DcdY0VS9CsG0BIyFK1hbU",
+      "id": "4DcdY0VS9CsG0BIyFK1hbU",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273ed5116d29604f0d7e2ef8b5f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02ed5116d29604f0d7e2ef8b5f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851ed5116d29604f0d7e2ef8b5f"
+        }
+      ],
+      "is_playable": true,
+      "name": "Deck The Halls",
+      "release_date": "2025-09-14",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:4DcdY0VS9CsG0BIyFK1hbU"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0VzjGHBEq1AjqXabKQIRUm"
+        },
+        "href": "https://api.spotify.com/v1/artists/0VzjGHBEq1AjqXabKQIRUm",
+        "id": "0VzjGHBEq1AjqXabKQIRUm",
+        "name": "Emergence Quartet",
+        "type": "artist",
+        "uri": "spotify:artist:0VzjGHBEq1AjqXabKQIRUm"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 138843,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "QZAKB2526432"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0vVffnEnqPrFWahxPCG85z"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0vVffnEnqPrFWahxPCG85z",
+    "id": "0vVffnEnqPrFWahxPCG85z",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Deck The Halls",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0vVffnEnqPrFWahxPCG85z"
   }
 }
