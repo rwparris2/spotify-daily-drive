@@ -340067,5 +340067,1276 @@
     "track_number": 1,
     "type": "track",
     "uri": "spotify:track:0vVffnEnqPrFWahxPCG85z"
+  },
+  "[\"dead moon\",\"i'm wise\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3En4SMrGwoaVbTIyWOQCqx"
+          },
+          "href": "https://api.spotify.com/v1/artists/3En4SMrGwoaVbTIyWOQCqx",
+          "id": "3En4SMrGwoaVbTIyWOQCqx",
+          "name": "Dead Moon",
+          "type": "artist",
+          "uri": "spotify:artist:3En4SMrGwoaVbTIyWOQCqx"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2tZAsErQds73KjbWHe4TBJ"
+      },
+      "href": "https://api.spotify.com/v1/albums/2tZAsErQds73KjbWHe4TBJ",
+      "id": "2tZAsErQds73KjbWHe4TBJ",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273d61b66b4f28cc5b39c2ea679"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02d61b66b4f28cc5b39c2ea679"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851d61b66b4f28cc5b39c2ea679"
+        }
+      ],
+      "is_playable": true,
+      "name": "Unknown Passage",
+      "release_date": "1989-07-15",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:2tZAsErQds73KjbWHe4TBJ"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3En4SMrGwoaVbTIyWOQCqx"
+        },
+        "href": "https://api.spotify.com/v1/artists/3En4SMrGwoaVbTIyWOQCqx",
+        "id": "3En4SMrGwoaVbTIyWOQCqx",
+        "name": "Dead Moon",
+        "type": "artist",
+        "uri": "spotify:artist:3En4SMrGwoaVbTIyWOQCqx"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 207095,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USQY51386377"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2HYh2iK4S18ULQwOxD2Lsd"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2HYh2iK4S18ULQwOxD2Lsd",
+    "id": "2HYh2iK4S18ULQwOxD2Lsd",
+    "is_local": false,
+    "is_playable": true,
+    "name": "I'm Wise",
+    "track_number": 5,
+    "type": "track",
+    "uri": "spotify:track:2HYh2iK4S18ULQwOxD2Lsd"
+  },
+  "[\"afghan whigs\",\"it kills\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/7IDrRpDz0cOuUVC32c8PKD"
+          },
+          "href": "https://api.spotify.com/v1/artists/7IDrRpDz0cOuUVC32c8PKD",
+          "id": "7IDrRpDz0cOuUVC32c8PKD",
+          "name": "The Afghan Whigs",
+          "type": "artist",
+          "uri": "spotify:artist:7IDrRpDz0cOuUVC32c8PKD"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1sjcPePbtKP6IHirkxxjht"
+      },
+      "href": "https://api.spotify.com/v1/albums/1sjcPePbtKP6IHirkxxjht",
+      "id": "1sjcPePbtKP6IHirkxxjht",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2735acec92b57398ef614f2c02c"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e025acec92b57398ef614f2c02c"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048515acec92b57398ef614f2c02c"
+        }
+      ],
+      "is_playable": true,
+      "name": "Do to the Beast",
+      "release_date": "2014-04-15",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:1sjcPePbtKP6IHirkxxjht"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7IDrRpDz0cOuUVC32c8PKD"
+        },
+        "href": "https://api.spotify.com/v1/artists/7IDrRpDz0cOuUVC32c8PKD",
+        "id": "7IDrRpDz0cOuUVC32c8PKD",
+        "name": "The Afghan Whigs",
+        "type": "artist",
+        "uri": "spotify:artist:7IDrRpDz0cOuUVC32c8PKD"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 213040,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USSUB1406103"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/7yUEsGIf62ydAQSlwe185g"
+    },
+    "href": "https://api.spotify.com/v1/tracks/7yUEsGIf62ydAQSlwe185g",
+    "id": "7yUEsGIf62ydAQSlwe185g",
+    "is_local": false,
+    "is_playable": true,
+    "name": "It Kills",
+    "track_number": 3,
+    "type": "track",
+    "uri": "spotify:track:7yUEsGIf62ydAQSlwe185g"
+  },
+  "[\"krs-one\",\"over ya head\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/2gINJ8xw86xawPyGvx1bla"
+          },
+          "href": "https://api.spotify.com/v1/artists/2gINJ8xw86xawPyGvx1bla",
+          "id": "2gINJ8xw86xawPyGvx1bla",
+          "name": "KRS-One",
+          "type": "artist",
+          "uri": "spotify:artist:2gINJ8xw86xawPyGvx1bla"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6g9rKb1kKlh0M0mS34kCSS"
+      },
+      "href": "https://api.spotify.com/v1/albums/6g9rKb1kKlh0M0mS34kCSS",
+      "id": "6g9rKb1kKlh0M0mS34kCSS",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27313402ce131f309b48a9bbc4c"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0213402ce131f309b48a9bbc4c"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485113402ce131f309b48a9bbc4c"
+        }
+      ],
+      "is_playable": true,
+      "name": "I Got Next",
+      "release_date": "1997-05-20",
+      "release_date_precision": "day",
+      "total_tracks": 19,
+      "type": "album",
+      "uri": "spotify:album:6g9rKb1kKlh0M0mS34kCSS"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2gINJ8xw86xawPyGvx1bla"
+        },
+        "href": "https://api.spotify.com/v1/artists/2gINJ8xw86xawPyGvx1bla",
+        "id": "2gINJ8xw86xawPyGvx1bla",
+        "name": "KRS-One",
+        "type": "artist",
+        "uri": "spotify:artist:2gINJ8xw86xawPyGvx1bla"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 136533,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USJI19710043"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3C1a2wHkSrZvD5Odc3mdmb"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3C1a2wHkSrZvD5Odc3mdmb",
+    "id": "3C1a2wHkSrZvD5Odc3mdmb",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Over Ya Head",
+    "track_number": 16,
+    "type": "track",
+    "uri": "spotify:track:3C1a2wHkSrZvD5Odc3mdmb"
+  },
+  "[\"everlast\",\"kill the emperor\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/14ZxDAK6ITtZZqPdiWrvSn"
+          },
+          "href": "https://api.spotify.com/v1/artists/14ZxDAK6ITtZZqPdiWrvSn",
+          "id": "14ZxDAK6ITtZZqPdiWrvSn",
+          "name": "Everlast",
+          "type": "artist",
+          "uri": "spotify:artist:14ZxDAK6ITtZZqPdiWrvSn"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4SZ4j7aCXaQq3PQSyJc1ay"
+      },
+      "href": "https://api.spotify.com/v1/albums/4SZ4j7aCXaQq3PQSyJc1ay",
+      "id": "4SZ4j7aCXaQq3PQSyJc1ay",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27350c2c922afadd25411d0554e"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0250c2c922afadd25411d0554e"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485150c2c922afadd25411d0554e"
+        }
+      ],
+      "is_playable": true,
+      "name": "Love, War and the Ghost of Whitey Ford",
+      "release_date": "2013-10-29",
+      "release_date_precision": "day",
+      "total_tracks": 16,
+      "type": "album",
+      "uri": "spotify:album:4SZ4j7aCXaQq3PQSyJc1ay"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/14ZxDAK6ITtZZqPdiWrvSn"
+        },
+        "href": "https://api.spotify.com/v1/artists/14ZxDAK6ITtZZqPdiWrvSn",
+        "id": "14ZxDAK6ITtZZqPdiWrvSn",
+        "name": "Everlast",
+        "type": "artist",
+        "uri": "spotify:artist:14ZxDAK6ITtZZqPdiWrvSn"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 204521,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USS1N1265201"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4wPtFimzGlCfINSf2nAAX4"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4wPtFimzGlCfINSf2nAAX4",
+    "id": "4wPtFimzGlCfINSf2nAAX4",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Kill the Emperor",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:4wPtFimzGlCfINSf2nAAX4"
+  },
+  "[\"house of pain\",\"heart full of sorrow (feat. sadat x)\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0AuW7OCyKfFrsMbtHrYgIV"
+          },
+          "href": "https://api.spotify.com/v1/artists/0AuW7OCyKfFrsMbtHrYgIV",
+          "id": "0AuW7OCyKfFrsMbtHrYgIV",
+          "name": "House Of Pain",
+          "type": "artist",
+          "uri": "spotify:artist:0AuW7OCyKfFrsMbtHrYgIV"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3TCcCdaRn4t2wKA9vE30mC"
+      },
+      "href": "https://api.spotify.com/v1/albums/3TCcCdaRn4t2wKA9vE30mC",
+      "id": "3TCcCdaRn4t2wKA9vE30mC",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27337a250b71bb444952e2095ec"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0237a250b71bb444952e2095ec"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485137a250b71bb444952e2095ec"
+        }
+      ],
+      "is_playable": true,
+      "name": "Truth Crushed To Earth Shall Rise Again",
+      "release_date": "1996-10-22",
+      "release_date_precision": "day",
+      "total_tracks": 13,
+      "type": "album",
+      "uri": "spotify:album:3TCcCdaRn4t2wKA9vE30mC"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0AuW7OCyKfFrsMbtHrYgIV"
+        },
+        "href": "https://api.spotify.com/v1/artists/0AuW7OCyKfFrsMbtHrYgIV",
+        "id": "0AuW7OCyKfFrsMbtHrYgIV",
+        "name": "House Of Pain",
+        "type": "artist",
+        "uri": "spotify:artist:0AuW7OCyKfFrsMbtHrYgIV"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5IW25QbC6I5yowQIUqK9d5"
+        },
+        "href": "https://api.spotify.com/v1/artists/5IW25QbC6I5yowQIUqK9d5",
+        "id": "5IW25QbC6I5yowQIUqK9d5",
+        "name": "Sadat x",
+        "type": "artist",
+        "uri": "spotify:artist:5IW25QbC6I5yowQIUqK9d5"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 224040,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USRH10904555"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0m1YMaRGJbrH4W94HYbAwd"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0m1YMaRGJbrH4W94HYbAwd",
+    "id": "0m1YMaRGJbrH4W94HYbAwd",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Heart Full of Sorrow (feat. Sadat X)",
+    "track_number": 4,
+    "type": "track",
+    "uri": "spotify:track:0m1YMaRGJbrH4W94HYbAwd"
+  },
+  "[\"del tha funkee homosapien\",\"same ol' thing\"]": null,
+  "[\"dean martin\",\"a marshmallow world\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+          },
+          "href": "https://api.spotify.com/v1/artists/49e4v89VmlDcFCMyDv9wQ9",
+          "id": "49e4v89VmlDcFCMyDv9wQ9",
+          "name": "Dean Martin",
+          "type": "artist",
+          "uri": "spotify:artist:49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/40db1dU3H6We95TkzEmbCP"
+      },
+      "href": "https://api.spotify.com/v1/albums/40db1dU3H6We95TkzEmbCP",
+      "id": "40db1dU3H6We95TkzEmbCP",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27363ab75ec70969df5fc5a67c7"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0263ab75ec70969df5fc5a67c7"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485163ab75ec70969df5fc5a67c7"
+        }
+      ],
+      "is_playable": true,
+      "name": "Classic Christmas",
+      "release_date": "2026-10-30",
+      "release_date_precision": "day",
+      "total_tracks": 12,
+      "type": "album",
+      "uri": "spotify:album:40db1dU3H6We95TkzEmbCP"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        },
+        "href": "https://api.spotify.com/v1/artists/49e4v89VmlDcFCMyDv9wQ9",
+        "id": "49e4v89VmlDcFCMyDv9wQ9",
+        "name": "Dean Martin",
+        "type": "artist",
+        "uri": "spotify:artist:49e4v89VmlDcFCMyDv9wQ9"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 162000,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USQX91301989"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4V54HzzcCSJC1kCmyEhbA8"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4V54HzzcCSJC1kCmyEhbA8",
+    "id": "4V54HzzcCSJC1kCmyEhbA8",
+    "is_local": false,
+    "is_playable": true,
+    "name": "A Marshmallow World",
+    "track_number": 8,
+    "type": "track",
+    "uri": "spotify:track:4V54HzzcCSJC1kCmyEhbA8"
+  },
+  "[\"make up\",\"(make me a) feelin' man\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/3S4UtnIGLI03OBpRy3wrNY"
+          },
+          "href": "https://api.spotify.com/v1/artists/3S4UtnIGLI03OBpRy3wrNY",
+          "id": "3S4UtnIGLI03OBpRy3wrNY",
+          "name": "The Make-Up",
+          "type": "artist",
+          "uri": "spotify:artist:3S4UtnIGLI03OBpRy3wrNY"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5Z9DRBDWiyPcYlWGU32q8C"
+      },
+      "href": "https://api.spotify.com/v1/albums/5Z9DRBDWiyPcYlWGU32q8C",
+      "id": "5Z9DRBDWiyPcYlWGU32q8C",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273d243862c7216846d597526f8"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02d243862c7216846d597526f8"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851d243862c7216846d597526f8"
+        }
+      ],
+      "is_playable": true,
+      "name": "Save Yourself",
+      "release_date": "2019-10-04",
+      "release_date_precision": "day",
+      "total_tracks": 9,
+      "type": "album",
+      "uri": "spotify:album:5Z9DRBDWiyPcYlWGU32q8C"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3S4UtnIGLI03OBpRy3wrNY"
+        },
+        "href": "https://api.spotify.com/v1/artists/3S4UtnIGLI03OBpRy3wrNY",
+        "id": "3S4UtnIGLI03OBpRy3wrNY",
+        "name": "The Make-Up",
+        "type": "artist",
+        "uri": "spotify:artist:3S4UtnIGLI03OBpRy3wrNY"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 244676,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "US35U1900407"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/150LVuzlbf6XvpID0hvhnn"
+    },
+    "href": "https://api.spotify.com/v1/tracks/150LVuzlbf6XvpID0hvhnn",
+    "id": "150LVuzlbf6XvpID0hvhnn",
+    "is_local": false,
+    "is_playable": true,
+    "name": "(Make Me A) Feelin' Man",
+    "track_number": 7,
+    "type": "track",
+    "uri": "spotify:track:150LVuzlbf6XvpID0hvhnn"
+  },
+  "[\"joe pass\",\"joe's blues\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4DuZTASH5eSyd0K73W6fuZ"
+          },
+          "href": "https://api.spotify.com/v1/artists/4DuZTASH5eSyd0K73W6fuZ",
+          "id": "4DuZTASH5eSyd0K73W6fuZ",
+          "name": "Joe Pass",
+          "type": "artist",
+          "uri": "spotify:artist:4DuZTASH5eSyd0K73W6fuZ"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2zdmAZybFyUmIMPDok4y6A"
+      },
+      "href": "https://api.spotify.com/v1/albums/2zdmAZybFyUmIMPDok4y6A",
+      "id": "2zdmAZybFyUmIMPDok4y6A",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27321549fb226e05c13ff17e70b"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0221549fb226e05c13ff17e70b"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485121549fb226e05c13ff17e70b"
+        }
+      ],
+      "is_playable": true,
+      "name": "Intercontinental",
+      "release_date": "2014-07-11",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:2zdmAZybFyUmIMPDok4y6A"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4DuZTASH5eSyd0K73W6fuZ"
+        },
+        "href": "https://api.spotify.com/v1/artists/4DuZTASH5eSyd0K73W6fuZ",
+        "id": "4DuZTASH5eSyd0K73W6fuZ",
+        "name": "Joe Pass",
+        "type": "artist",
+        "uri": "spotify:artist:4DuZTASH5eSyd0K73W6fuZ"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 357622,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "DEPI81302583"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0vQrNXnsWlT2MznvilS88h"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0vQrNXnsWlT2MznvilS88h",
+    "id": "0vQrNXnsWlT2MznvilS88h",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Joe's Blues",
+    "track_number": 7,
+    "type": "track",
+    "uri": "spotify:track:0vQrNXnsWlT2MznvilS88h"
+  },
+  "[\"sofia isella\",\"the chicken is naked and afraid\"]": {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/40Aif8AfzbNGA2s52ESEE2"
+          },
+          "href": "https://api.spotify.com/v1/artists/40Aif8AfzbNGA2s52ESEE2",
+          "id": "40Aif8AfzbNGA2s52ESEE2",
+          "name": "SOFIA ISELLA",
+          "type": "artist",
+          "uri": "spotify:artist:40Aif8AfzbNGA2s52ESEE2"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2QlGlvLUEon9SaUGNj78cy"
+      },
+      "href": "https://api.spotify.com/v1/albums/2QlGlvLUEon9SaUGNj78cy",
+      "id": "2QlGlvLUEon9SaUGNj78cy",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273c140226d844ce61e8e7f2fb4"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02c140226d844ce61e8e7f2fb4"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851c140226d844ce61e8e7f2fb4"
+        }
+      ],
+      "is_playable": true,
+      "name": "Something is a shell .",
+      "release_date": "2026-04-17",
+      "release_date_precision": "day",
+      "total_tracks": 6,
+      "type": "album",
+      "uri": "spotify:album:2QlGlvLUEon9SaUGNj78cy"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/40Aif8AfzbNGA2s52ESEE2"
+        },
+        "href": "https://api.spotify.com/v1/artists/40Aif8AfzbNGA2s52ESEE2",
+        "id": "40Aif8AfzbNGA2s52ESEE2",
+        "name": "SOFIA ISELLA",
+        "type": "artist",
+        "uri": "spotify:artist:40Aif8AfzbNGA2s52ESEE2"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 220923,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "QT6622658801"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2Ms80o5izRuGsYs7PPhZN6"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2Ms80o5izRuGsYs7PPhZN6",
+    "id": "2Ms80o5izRuGsYs7PPhZN6",
+    "is_local": false,
+    "is_playable": true,
+    "name": "The Chicken is Naked and Afraid",
+    "track_number": 4,
+    "type": "track",
+    "uri": "spotify:track:2Ms80o5izRuGsYs7PPhZN6"
+  },
+  "[\"miles davis\",\"all of you (feat. john coltrane, red garland, paul chambers & philly joe jones)\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4"
+          },
+          "href": "https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4",
+          "id": "0kbYTNQb4Pb1rPbbaF0pT4",
+          "name": "Miles Davis",
+          "type": "artist",
+          "uri": "spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4VUawqEDCHHfrUe77ScQ2K"
+      },
+      "href": "https://api.spotify.com/v1/albums/4VUawqEDCHHfrUe77ScQ2K",
+      "id": "4VUawqEDCHHfrUe77ScQ2K",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273cb6f92683ff9ad65f27a3f9f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02cb6f92683ff9ad65f27a3f9f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851cb6f92683ff9ad65f27a3f9f"
+        }
+      ],
+      "is_playable": true,
+      "name": "'Round About Midnight",
+      "release_date": "1957-03-18",
+      "release_date_precision": "day",
+      "total_tracks": 19,
+      "type": "album",
+      "uri": "spotify:album:4VUawqEDCHHfrUe77ScQ2K"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4"
+        },
+        "href": "https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4",
+        "id": "0kbYTNQb4Pb1rPbbaF0pT4",
+        "name": "Miles Davis",
+        "type": "artist",
+        "uri": "spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2hGh5VOeeqimQFxqXvfCUf"
+        },
+        "href": "https://api.spotify.com/v1/artists/2hGh5VOeeqimQFxqXvfCUf",
+        "id": "2hGh5VOeeqimQFxqXvfCUf",
+        "name": "John Coltrane",
+        "type": "artist",
+        "uri": "spotify:artist:2hGh5VOeeqimQFxqXvfCUf"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/35iymrFS4VnsKn35ebHKX9"
+        },
+        "href": "https://api.spotify.com/v1/artists/35iymrFS4VnsKn35ebHKX9",
+        "id": "35iymrFS4VnsKn35ebHKX9",
+        "name": "Red Garland",
+        "type": "artist",
+        "uri": "spotify:artist:35iymrFS4VnsKn35ebHKX9"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0M1UOBJZ9tcKJbrbnVlHZG"
+        },
+        "href": "https://api.spotify.com/v1/artists/0M1UOBJZ9tcKJbrbnVlHZG",
+        "id": "0M1UOBJZ9tcKJbrbnVlHZG",
+        "name": "Paul Chambers",
+        "type": "artist",
+        "uri": "spotify:artist:0M1UOBJZ9tcKJbrbnVlHZG"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4WhH68K75YKSAwHAqWFpi1"
+        },
+        "href": "https://api.spotify.com/v1/artists/4WhH68K75YKSAwHAqWFpi1",
+        "id": "4WhH68K75YKSAwHAqWFpi1",
+        "name": "Philly Joe Jones",
+        "type": "artist",
+        "uri": "spotify:artist:4WhH68K75YKSAwHAqWFpi1"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 420693,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USSM15600491"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/21HG0QIgIcVQ2EZeXubaqL"
+    },
+    "href": "https://api.spotify.com/v1/tracks/21HG0QIgIcVQ2EZeXubaqL",
+    "id": "21HG0QIgIcVQ2EZeXubaqL",
+    "is_local": false,
+    "is_playable": true,
+    "name": "All of You (feat. John Coltrane, Red Garland, Paul Chambers & Philly Joe Jones)",
+    "track_number": 3,
+    "type": "track",
+    "uri": "spotify:track:21HG0QIgIcVQ2EZeXubaqL"
+  },
+  "[\"bree runway\",\"gucci (with maliibu miitch)\"]": {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/58hqTaCiqGrMsNmmm3qL7w"
+          },
+          "href": "https://api.spotify.com/v1/artists/58hqTaCiqGrMsNmmm3qL7w",
+          "id": "58hqTaCiqGrMsNmmm3qL7w",
+          "name": "Bree Runway",
+          "type": "artist",
+          "uri": "spotify:artist:58hqTaCiqGrMsNmmm3qL7w"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/5J1JcdYCPj44YKz6kVA5wx"
+          },
+          "href": "https://api.spotify.com/v1/artists/5J1JcdYCPj44YKz6kVA5wx",
+          "id": "5J1JcdYCPj44YKz6kVA5wx",
+          "name": "Maliibu Miitch",
+          "type": "artist",
+          "uri": "spotify:artist:5J1JcdYCPj44YKz6kVA5wx"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/10PTninRbAexjFF00kGztj"
+      },
+      "href": "https://api.spotify.com/v1/albums/10PTninRbAexjFF00kGztj",
+      "id": "10PTninRbAexjFF00kGztj",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273b535b546e73e1605477c7b87"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02b535b546e73e1605477c7b87"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851b535b546e73e1605477c7b87"
+        }
+      ],
+      "is_playable": true,
+      "name": "Gucci (with Maliibu Miitch)",
+      "release_date": "2020-07-23",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:10PTninRbAexjFF00kGztj"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/58hqTaCiqGrMsNmmm3qL7w"
+        },
+        "href": "https://api.spotify.com/v1/artists/58hqTaCiqGrMsNmmm3qL7w",
+        "id": "58hqTaCiqGrMsNmmm3qL7w",
+        "name": "Bree Runway",
+        "type": "artist",
+        "uri": "spotify:artist:58hqTaCiqGrMsNmmm3qL7w"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5J1JcdYCPj44YKz6kVA5wx"
+        },
+        "href": "https://api.spotify.com/v1/artists/5J1JcdYCPj44YKz6kVA5wx",
+        "id": "5J1JcdYCPj44YKz6kVA5wx",
+        "name": "Maliibu Miitch",
+        "type": "artist",
+        "uri": "spotify:artist:5J1JcdYCPj44YKz6kVA5wx"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 181082,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "GBUM72003506"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1ukol6ChYGXUrGaBTrAs4B"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1ukol6ChYGXUrGaBTrAs4B",
+    "id": "1ukol6ChYGXUrGaBTrAs4B",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Gucci (with Maliibu Miitch)",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:1ukol6ChYGXUrGaBTrAs4B"
+  },
+  "[\"jimmy smith\",\"jingle bells\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/5GXruybcLmXPjR9rKKFyS6"
+          },
+          "href": "https://api.spotify.com/v1/artists/5GXruybcLmXPjR9rKKFyS6",
+          "id": "5GXruybcLmXPjR9rKKFyS6",
+          "name": "Jimmy Smith",
+          "type": "artist",
+          "uri": "spotify:artist:5GXruybcLmXPjR9rKKFyS6"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0uhYdmdjyACeqr61Pf6gPC"
+      },
+      "href": "https://api.spotify.com/v1/albums/0uhYdmdjyACeqr61Pf6gPC",
+      "id": "0uhYdmdjyACeqr61Pf6gPC",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2736231ac90676a882ef1769e99"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e026231ac90676a882ef1769e99"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048516231ac90676a882ef1769e99"
+        }
+      ],
+      "is_playable": true,
+      "name": "Christmas Cookin'",
+      "release_date": "1964-12-01",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:0uhYdmdjyACeqr61Pf6gPC"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5GXruybcLmXPjR9rKKFyS6"
+        },
+        "href": "https://api.spotify.com/v1/artists/5GXruybcLmXPjR9rKKFyS6",
+        "id": "5GXruybcLmXPjR9rKKFyS6",
+        "name": "Jimmy Smith",
+        "type": "artist",
+        "uri": "spotify:artist:5GXruybcLmXPjR9rKKFyS6"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 195066,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USF068927570"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5vKk4lLadgRwyfBny56J8P"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5vKk4lLadgRwyfBny56J8P",
+    "id": "5vKk4lLadgRwyfBny56J8P",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Jingle Bells",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:5vKk4lLadgRwyfBny56J8P"
+  },
+  "[\"sofia isella\",\"hot gum\"]": {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/40Aif8AfzbNGA2s52ESEE2"
+          },
+          "href": "https://api.spotify.com/v1/artists/40Aif8AfzbNGA2s52ESEE2",
+          "id": "40Aif8AfzbNGA2s52ESEE2",
+          "name": "SOFIA ISELLA",
+          "type": "artist",
+          "uri": "spotify:artist:40Aif8AfzbNGA2s52ESEE2"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2OajtROrr8awCu9utpvGFz"
+      },
+      "href": "https://api.spotify.com/v1/albums/2OajtROrr8awCu9utpvGFz",
+      "id": "2OajtROrr8awCu9utpvGFz",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273f467caade4882807bd261106"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02f467caade4882807bd261106"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851f467caade4882807bd261106"
+        }
+      ],
+      "is_playable": true,
+      "name": "Hot Gum",
+      "release_date": "2023-05-05",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:2OajtROrr8awCu9utpvGFz"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/40Aif8AfzbNGA2s52ESEE2"
+        },
+        "href": "https://api.spotify.com/v1/artists/40Aif8AfzbNGA2s52ESEE2",
+        "id": "40Aif8AfzbNGA2s52ESEE2",
+        "name": "SOFIA ISELLA",
+        "type": "artist",
+        "uri": "spotify:artist:40Aif8AfzbNGA2s52ESEE2"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 240937,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "TCAHA2329086"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3ENzDf9yNtgQ3NPSOfVhN8"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3ENzDf9yNtgQ3NPSOfVhN8",
+    "id": "3ENzDf9yNtgQ3NPSOfVhN8",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Hot Gum",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:3ENzDf9yNtgQ3NPSOfVhN8"
+  },
+  "[\"jet\",\"last chance\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/5ypxebeHEIXjMtJb17uJlI"
+          },
+          "href": "https://api.spotify.com/v1/artists/5ypxebeHEIXjMtJb17uJlI",
+          "id": "5ypxebeHEIXjMtJb17uJlI",
+          "name": "Jet",
+          "type": "artist",
+          "uri": "spotify:artist:5ypxebeHEIXjMtJb17uJlI"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6svS1vGX5qyK9mhz8ijzxs"
+      },
+      "href": "https://api.spotify.com/v1/albums/6svS1vGX5qyK9mhz8ijzxs",
+      "id": "6svS1vGX5qyK9mhz8ijzxs",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27301fe3e94ab830a543d8f6a93"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0201fe3e94ab830a543d8f6a93"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485101fe3e94ab830a543d8f6a93"
+        }
+      ],
+      "is_playable": true,
+      "name": "Get Born (Deluxe Edition)",
+      "release_date": "2003-09-14",
+      "release_date_precision": "day",
+      "total_tracks": 24,
+      "type": "album",
+      "uri": "spotify:album:6svS1vGX5qyK9mhz8ijzxs"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5ypxebeHEIXjMtJb17uJlI"
+        },
+        "href": "https://api.spotify.com/v1/artists/5ypxebeHEIXjMtJb17uJlI",
+        "id": "5ypxebeHEIXjMtJb17uJlI",
+        "name": "Jet",
+        "type": "artist",
+        "uri": "spotify:artist:5ypxebeHEIXjMtJb17uJlI"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 112266,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "USEE10340561"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2cVXCPY1QevdPt2QlIwLaN"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2cVXCPY1QevdPt2QlIwLaN",
+    "id": "2cVXCPY1QevdPt2QlIwLaN",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Last Chance",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:2cVXCPY1QevdPt2QlIwLaN"
+  },
+  "[\"closure in moscow\",\"reindeer age\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4I1DvdLsieFgvgYbr8NRfh"
+          },
+          "href": "https://api.spotify.com/v1/artists/4I1DvdLsieFgvgYbr8NRfh",
+          "id": "4I1DvdLsieFgvgYbr8NRfh",
+          "name": "Closure in Moscow",
+          "type": "artist",
+          "uri": "spotify:artist:4I1DvdLsieFgvgYbr8NRfh"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2xHj8hmXi1wQ2v6DWIkhLV"
+      },
+      "href": "https://api.spotify.com/v1/albums/2xHj8hmXi1wQ2v6DWIkhLV",
+      "id": "2xHj8hmXi1wQ2v6DWIkhLV",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273bf3545fbdfe037cbf123953f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02bf3545fbdfe037cbf123953f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851bf3545fbdfe037cbf123953f"
+        }
+      ],
+      "is_playable": true,
+      "name": "First Temple",
+      "release_date": "2009-05-05",
+      "release_date_precision": "day",
+      "total_tracks": 12,
+      "type": "album",
+      "uri": "spotify:album:2xHj8hmXi1wQ2v6DWIkhLV"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4I1DvdLsieFgvgYbr8NRfh"
+        },
+        "href": "https://api.spotify.com/v1/artists/4I1DvdLsieFgvgYbr8NRfh",
+        "id": "4I1DvdLsieFgvgYbr8NRfh",
+        "name": "Closure in Moscow",
+        "type": "artist",
+        "uri": "spotify:artist:4I1DvdLsieFgvgYbr8NRfh"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 234146,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "US3X50916802"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/56oW0yTL6PXsdXkunBW6yk"
+    },
+    "href": "https://api.spotify.com/v1/tracks/56oW0yTL6PXsdXkunBW6yk",
+    "id": "56oW0yTL6PXsdXkunBW6yk",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Reindeer Age",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:56oW0yTL6PXsdXkunBW6yk"
+  },
+  "[\"gentle giant\",\"proclamation\"]": {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1hrQ50kU6hMQBVLatqUqnO"
+          },
+          "href": "https://api.spotify.com/v1/artists/1hrQ50kU6hMQBVLatqUqnO",
+          "id": "1hrQ50kU6hMQBVLatqUqnO",
+          "name": "Gentle Giant",
+          "type": "artist",
+          "uri": "spotify:artist:1hrQ50kU6hMQBVLatqUqnO"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1Tuh9NcJDxe8aWOcOh26JW"
+      },
+      "href": "https://api.spotify.com/v1/albums/1Tuh9NcJDxe8aWOcOh26JW",
+      "id": "1Tuh9NcJDxe8aWOcOh26JW",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2730329d3fb7e4fd5644e69e223"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e020329d3fb7e4fd5644e69e223"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048510329d3fb7e4fd5644e69e223"
+        }
+      ],
+      "is_playable": true,
+      "name": "The Power and the Glory",
+      "release_date": "1974-09-20",
+      "release_date_precision": "day",
+      "total_tracks": 13,
+      "type": "album",
+      "uri": "spotify:album:1Tuh9NcJDxe8aWOcOh26JW"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1hrQ50kU6hMQBVLatqUqnO"
+        },
+        "href": "https://api.spotify.com/v1/artists/1hrQ50kU6hMQBVLatqUqnO",
+        "id": "1hrQ50kU6hMQBVLatqUqnO",
+        "name": "Gentle Giant",
+        "type": "artist",
+        "uri": "spotify:artist:1hrQ50kU6hMQBVLatqUqnO"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 407533,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "US4D40400438"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/68GwNNTE7XHAelw11iRCs2"
+    },
+    "href": "https://api.spotify.com/v1/tracks/68GwNNTE7XHAelw11iRCs2",
+    "id": "68GwNNTE7XHAelw11iRCs2",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Proclamation",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:68GwNNTE7XHAelw11iRCs2"
   }
 }
