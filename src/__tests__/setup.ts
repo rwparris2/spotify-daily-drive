@@ -11,7 +11,6 @@ process.env.BANNED_ARTISTS_CONFIG_PATH = 'src/__tests__/fixtures/banned-artists.
 // them from .env. dotenv's default override:false skips keys that already
 // own a property on process.env, even if the value is empty.
 process.env.LISTENBRAINZ_USER_TOKEN = '';
-process.env.LASTFM_API_KEY = '';
 
 import { tmpdir } from 'node:os';
 import { mkdtempSync } from 'node:fs';
@@ -22,13 +21,11 @@ process.env.LISTENBRAINZ_SPOTIFY_CACHE_PATH = join(
   testCacheDir,
   'listenbrainz-spotify-tracks.json',
 );
-process.env.LASTFM_SPOTIFY_CACHE_PATH = join(testCacheDir, 'lastfm-spotify-tracks.json');
 process.env.TRACK_HISTORY_PATH = join(testCacheDir, 'track-history.json');
 
 import { rmSync } from 'node:fs';
 import { afterAll, afterEach } from 'vitest';
 import { mswServer } from './mswServer.js';
-import { resetCacheForTest as resetLastFmCache } from '../LastFmSpotifyCache.js';
 import { resetCacheForTest as resetListenBrainzCache } from '../ListenBrainzSpotifyCache.js';
 
 mswServer.listen({ onUnhandledRequest: 'error' });
@@ -37,9 +34,7 @@ afterEach(() => {
   mswServer.resetHandlers();
   // Reset in-memory cache state and remove the per-test-worker disk file so
   // each test runs against a cold cache.
-  resetLastFmCache();
   resetListenBrainzCache();
-  rmSync(process.env.LASTFM_SPOTIFY_CACHE_PATH ?? '', { force: true });
   rmSync(process.env.LISTENBRAINZ_SPOTIFY_CACHE_PATH ?? '', { force: true });
   rmSync(process.env.TRACK_HISTORY_PATH ?? '', { force: true });
 });

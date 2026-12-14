@@ -1,11 +1,10 @@
 import { Page, SimplifiedPlaylist, Track } from '@spotify/web-api-ts-sdk';
 import { spotifyClient } from './SpotifyClient.js';
 import { getCachedPlaylistTracks, setCachedPlaylistTracks } from './SpotifyPlaylistTracksCache.js';
-import { fetchListenBrainzRecommendations } from './ListenBrainz.js';
-import { fetchLastFmDiscoveries } from './LastFm.js';
+import { fetchListenBrainzRadio, fetchListenBrainzRecommendations } from './ListenBrainz.js';
 import _ from 'lodash';
 import { SPOTIFY_PLAYLIST_ID } from './config.js';
-import { filterBannedTracks, loadBannedArtists } from './BannedArtists.js';
+import { filterBannedTracks, isTrackBanned, loadBannedArtists } from './BannedArtists.js';
 import type { SourcedTrack } from './DailyDrivePlaylistItem.js';
 import { isBlockedByHistory, loadTrackHistory, todayUtc } from './TrackHistory.js';
 
@@ -201,15 +200,15 @@ export async function fetchSpotifyTracks(options: {
       fetchListenBrainzRecommendations({ numberOfTracks: PER_SOURCE_TRACK_COUNT }),
     ]);
 
-  const spotifyNativePool: Track[] = [
-    ...playlistResults,
-    ...topResults,
-    ...recentResults,
-    ...savedResults,
-  ].map((st) => st.track);
+  const banned = await loadBannedArtists();
 
-  const lastFmResults = await fetchLastFmDiscoveries({
-    seedTracks: spotifyNativePool,
+  // Seed radio only from tracks that survive the ban list, or banned artists pull in their neighbours.
+  const radioSeeds: Track[] = [...playlistResults, ...topResults, ...recentResults, ...savedResults]
+    .map((st) => st.track)
+    .filter((track) => !isTrackBanned(track, banned));
+
+  const radioResults = await fetchListenBrainzRadio({
+    seedTracks: radioSeeds,
     numberOfTracks: PER_SOURCE_TRACK_COUNT,
   });
 
@@ -219,11 +218,10 @@ export async function fetchSpotifyTracks(options: {
     ...recentResults,
     ...savedResults,
     ...listenBrainzResults,
-    ...lastFmResults,
+    ...radioResults,
   ];
 
   // Drop banned artists before sampling so they don't consume target slots.
-  const banned = await loadBannedArtists();
   const { kept, removed } = filterBannedTracks(allAvailableTracks, banned);
   if (removed.length > 0) {
     const artists = _.uniq(removed.flatMap((t) => t.track.artists.map((a) => a.name)));

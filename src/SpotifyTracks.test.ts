@@ -149,8 +149,8 @@ describe('fetchSpotifyTracks', () => {
     expect(ids).not.toContain('banned2');
   });
 
-  it('includes Last.fm-tagged discoveries in the merged output when LASTFM_API_KEY is set', async () => {
-    process.env.LASTFM_API_KEY = 'test_lastfm_key';
+  it('includes ListenBrainz radio discoveries in the merged output when LISTENBRAINZ_USER_TOKEN is set', async () => {
+    process.env.LISTENBRAINZ_USER_TOKEN = 'lb_test_token';
     try {
       // Stub the four Spotify-native sources with at least one track that has a recognizable artist.
       mockUserPlaylists([
@@ -160,23 +160,30 @@ describe('fetchSpotifyTracks', () => {
       mockRecentlyPlayed([]);
       mockSavedTracks([]);
 
-      // Stub Last.fm to return a discovery for the seed.
+      // Weekly playlists find nothing (invalid token response); radio returns a discovery for the seed.
       mswServer.use(
-        http.get('https://ws.audioscrobbler.com/2.0/', ({ request }) => {
-          const url = new URL(request.url);
-          const method = url.searchParams.get('method');
-          if (method === 'track.getSimilar') {
-            return HttpResponse.json({
-              similartracks: {
-                track: [{ name: 'Discovery Song', artist: { name: 'Discovery Artist' } }],
+        http.get('https://api.listenbrainz.org/1/validate-token', () =>
+          HttpResponse.json({ valid: false }),
+        ),
+        http.get('https://api.listenbrainz.org/1/explore/lb-radio', () =>
+          HttpResponse.json({
+            payload: {
+              jspf: {
+                playlist: {
+                  track: [
+                    {
+                      creator: 'Discovery Artist',
+                      title: 'Discovery Song',
+                      identifier: [
+                        'https://musicbrainz.org/recording/33333333-3333-3333-3333-333333333333',
+                      ],
+                    },
+                  ],
+                },
               },
-            });
-          }
-          if (method === 'artist.getSimilar') {
-            return HttpResponse.json({ similarartists: { artist: [] } });
-          }
-          return HttpResponse.json({});
-        }),
+            },
+          }),
+        ),
         http.get('https://api.spotify.com/v1/search', ({ request }) => {
           const q = new URL(request.url).searchParams.get('q') ?? '';
           if (q.includes('Discovery Song')) {
@@ -200,10 +207,10 @@ describe('fetchSpotifyTracks', () => {
 
       const result = await fetchSpotifyTracks({ numberOfTracks: 20 });
 
-      const lastFmSourced = result.filter((st) => st.source.startsWith('last.fm'));
-      expect(lastFmSourced.length).toBeGreaterThan(0);
+      const radioSourced = result.filter((st) => st.source.startsWith('listenbrainz radio'));
+      expect(radioSourced.length).toBeGreaterThan(0);
     } finally {
-      delete process.env.LASTFM_API_KEY;
+      delete process.env.LISTENBRAINZ_USER_TOKEN;
     }
   });
 });

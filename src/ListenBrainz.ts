@@ -34,6 +34,9 @@ type JspfPlaylist = {
 
 type CreatedForResponse = { playlists?: { playlist?: JspfPlaylist }[] };
 type PlaylistResponse = { playlist?: JspfPlaylist };
+type RadioResponse = { payload?: { jspf?: { playlist?: JspfPlaylist } } };
+
+const RADIO_SEED_ARTIST_COUNT = 5;
 
 const PLAYLIST_SOURCES = [
   { sourcePatch: 'weekly-jams', label: 'listenbrainz weekly jams' },
@@ -91,6 +94,77 @@ export async function fetchListenBrainzRecommendations(options: {
     .uniqBy((t) => t.track.id)
     .sampleSize(options.numberOfTracks)
     .value();
+}
+
+/**
+ * LB Radio: for a few of the user's own artists, fetch tracks by similar artists.
+ * Tracks by the seed artists themselves are dropped so this source adds discovery.
+ */
+export async function fetchListenBrainzRadio(options: {
+  seedTracks: Track[];
+  numberOfTracks: number;
+}): Promise<SourcedTrack[]> {
+  const token = process.env.LISTENBRAINZ_USER_TOKEN;
+  if (!token) return [];
+
+  const seedArtists = _.sampleSize(
+    _.uniq(options.seedTracks.map((t) => t.artists[0]?.name).filter((n): n is string => !!n)),
+    RADIO_SEED_ARTIST_COUNT,
+  );
+  const seedArtistsLower = new Set(seedArtists.map((n) => n.toLowerCase()));
+
+  const candidates: { jspf: JspfTrack; source: string }[] = [];
+  for (const seedArtist of seedArtists) {
+    const tracks = await fetchRadioTracks(token, seedArtist);
+    if (tracks === 'blocked') {
+      console.error('ListenBrainz served a bot check instead of radio; skipping the rest.');
+      break;
+    }
+    for (const jspf of tracks) {
+      candidates.push({ jspf, source: `listenbrainz radio — like ${seedArtist}` });
+    }
+  }
+
+  // Resolve in random order and stop at the target: each cache miss costs a Spotify search.
+  const resolved: SourcedTrack[] = [];
+  const seenTrackIds = new Set<string>();
+  for (const { jspf, source } of _.shuffle(candidates)) {
+    if (resolved.length >= options.numberOfTracks) break;
+    const sourcedTrack = (await resolveJspfTrack(jspf, source))?.sourcedTrack;
+    // Compare Spotify's artist names, not LB's: the two spell some artists differently.
+    const bySeedArtist = sourcedTrack?.track.artists.some((a) =>
+      seedArtistsLower.has(a.name.toLowerCase()),
+    );
+    if (sourcedTrack && !bySeedArtist && !seenTrackIds.has(sourcedTrack.track.id)) {
+      seenTrackIds.add(sourcedTrack.track.id);
+      resolved.push(sourcedTrack);
+    }
+  }
+  return resolved;
+}
+
+async function fetchRadioTracks(
+  token: string,
+  artistName: string,
+): Promise<JspfTrack[] | 'blocked'> {
+  const query = new URLSearchParams({ prompt: `artist:(${artistName})`, mode: 'easy' });
+  try {
+    const res = await fetch(`${LB_BASE}/1/explore/lb-radio?${query.toString()}`, {
+      headers: { Authorization: `Token ${token}` },
+    });
+    if (!res.ok) {
+      // 400 = LB doesn't know this artist; common and harmless.
+      console.error(`ListenBrainz radio for ${artistName} failed: ${res.status}`);
+      return [];
+    }
+    // When throttled, LB answers 200 with an HTML "Verifying your browser" page.
+    if (!res.headers.get('content-type')?.includes('application/json')) return 'blocked';
+    const data = (await res.json()) as RadioResponse;
+    return data.payload?.jspf?.playlist?.track ?? [];
+  } catch (e) {
+    console.error(`ListenBrainz radio for ${artistName} error:`, (e as Error).message);
+    return [];
+  }
 }
 
 type ResolvedJspf = { sourcedTrack: SourcedTrack | undefined; fromCache: boolean };

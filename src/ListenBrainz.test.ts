@@ -2,7 +2,7 @@ import type { Track } from '@spotify/web-api-ts-sdk';
 import { http, HttpResponse } from 'msw';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { mswServer } from './__tests__/mswServer.js';
-import { fetchListenBrainzRecommendations } from './ListenBrainz.js';
+import { fetchListenBrainzRadio, fetchListenBrainzRecommendations } from './ListenBrainz.js';
 import {
   getCachedListenBrainzTrack,
   setCachedListenBrainzTrack,
@@ -347,5 +347,116 @@ describe('fetchListenBrainzRecommendations', () => {
 
     const result = await fetchListenBrainzRecommendations({ numberOfTracks: 15 });
     expect(result).toHaveLength(15);
+  });
+});
+
+function seedTrack(artist: string): Track {
+  return { id: `seed-${artist}`, name: 'Seed', artists: [{ name: artist }] } as Track;
+}
+
+function mockRadio(tracks: { mbid: string; artist: string; title: string }[]) {
+  return http.get('https://api.listenbrainz.org/1/explore/lb-radio', () =>
+    HttpResponse.json({
+      payload: {
+        jspf: {
+          playlist: {
+            track: tracks.map((t) => ({
+              creator: t.artist,
+              title: t.title,
+              identifier: [`https://musicbrainz.org/recording/${t.mbid}`],
+            })),
+          },
+        },
+      },
+    }),
+  );
+}
+
+describe('fetchListenBrainzRadio', () => {
+  const originalToken = process.env.LISTENBRAINZ_USER_TOKEN;
+  beforeEach(() => {
+    process.env.LISTENBRAINZ_USER_TOKEN = 'lb_test_token';
+  });
+  afterEach(() => {
+    if (originalToken === undefined) delete process.env.LISTENBRAINZ_USER_TOKEN;
+    else process.env.LISTENBRAINZ_USER_TOKEN = originalToken;
+  });
+
+  it('returns [] when LISTENBRAINZ_USER_TOKEN is unset (no network calls)', async () => {
+    delete process.env.LISTENBRAINZ_USER_TOKEN;
+    const result = await fetchListenBrainzRadio({
+      seedTracks: [seedTrack('Seed Artist')],
+      numberOfTracks: 5,
+    });
+    expect(result).toEqual([]);
+  });
+
+  it('resolves similar-artist tracks and drops tracks by the seed artist', async () => {
+    mswServer.use(
+      mockRadio([
+        // LB spells the seed artist differently; the Spotify match still identifies it.
+        {
+          mbid: '44444444-4444-4444-4444-444444444444',
+          artist: 'Seed Artist and Co',
+          title: 'Own Song',
+        },
+        { mbid: '55555555-5555-5555-5555-555555555555', artist: 'Similar', title: 'New Song' },
+      ]),
+      http.get('https://api.spotify.com/v1/search', ({ request }) => {
+        const own = (new URL(request.url).searchParams.get('q') ?? '').includes('Own Song');
+        const id = own ? 'spot-own' : 'spot-new';
+        return HttpResponse.json({
+          tracks: {
+            items: [
+              {
+                id,
+                name: own ? 'Own Song' : 'New Song',
+                uri: `spotify:track:${id}`,
+                artists: [{ name: own ? 'Seed Artist' : 'Similar' }],
+                type: 'track',
+              },
+            ],
+          },
+        });
+      }),
+    );
+    const result = await fetchListenBrainzRadio({
+      seedTracks: [seedTrack('Seed Artist')],
+      numberOfTracks: 5,
+    });
+    expect(result).toHaveLength(1);
+    expect(result[0]).toMatchObject({
+      track: { id: 'spot-new' },
+      source: 'listenbrainz radio — like Seed Artist',
+    });
+  });
+
+  it('returns [] when LB Radio rejects the seed artist', async () => {
+    mswServer.use(
+      http.get('https://api.listenbrainz.org/1/explore/lb-radio', () =>
+        HttpResponse.json({ error: 'could not be looked up' }, { status: 400 }),
+      ),
+    );
+    const result = await fetchListenBrainzRadio({
+      seedTracks: [seedTrack('Unknown Artist')],
+      numberOfTracks: 5,
+    });
+    expect(result).toEqual([]);
+  });
+
+  it('stops calling LB Radio once it serves a bot check', async () => {
+    let calls = 0;
+    mswServer.use(
+      http.get('https://api.listenbrainz.org/1/explore/lb-radio', () => {
+        calls += 1;
+        return HttpResponse.html('<!DOCTYPE html><title>Verifying your browser</title>');
+      }),
+    );
+    const result = await fetchListenBrainzRadio({
+      seedTracks: [seedTrack('A'), seedTrack('B'), seedTrack('C')],
+      numberOfTracks: 5,
+    });
+    expect(result).toEqual([]);
+    expect(calls).toBe(1);
   });
 });

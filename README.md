@@ -58,19 +58,15 @@ The scheduling story is split in two because GitHub's own scheduled workflows we
 - [`.github/workflows/daily-drive.yml`](.github/workflows/daily-drive.yml) runs the CLI and commits the refreshed track cache back to the repo so it persists across runs. It only fires on `workflow_dispatch` (no GitHub-native cron).
 - [`cron-trigger/`](cron-trigger/) is a tiny Cloudflare Worker that pokes the workflow on schedule via the GitHub API. See [`cron-trigger/README.md`](cron-trigger/README.md) for one-time setup.
 
-**GitHub side:** add `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET`, `SPOTIFY_REFRESH_TOKEN`, `SPOTIFY_PLAYLIST_ID`, and (optionally) `LASTFM_API_KEY` / `LISTENBRAINZ_USER_TOKEN` as Actions secrets.
+**GitHub side:** add `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET`, `SPOTIFY_REFRESH_TOKEN`, `SPOTIFY_PLAYLIST_ID`, and (optionally) `LISTENBRAINZ_USER_TOKEN` as Actions secrets.
 
-**Cloudflare side:** deploy the Worker (`cd cron-trigger && npx wrangler deploy`) with a `GITHUB_TOKEN` secret (a fine-grained PAT with `Actions: Read and write` on this repo). The Worker fires `0 11 * * *` UTC (≈ 6am EST / 7am EDT).
+**Cloudflare side:** deploy the Worker (`cd cron-trigger && npx wrangler deploy`) with a `GITHUB_TOKEN` secret (a fine-grained PAT with `Actions: Read and write` on this repo). The Worker fires `45 11 * * mon-fri` and `30 14 * * sat,sun` UTC (weekdays ≈ 6:45am EST / 7:45am EDT).
 
-If you don't care about exact timing, you can skip the Worker and add `schedule: cron: "0 11 * * *"` back to the workflow — just be prepared for the runs to drift by hours.
+If you don't care about exact timing, you can skip the Worker and add `schedule: cron: "45 11 * * *"` back to the workflow — just be prepared for the runs to drift by hours.
 
 ### Optional: ListenBrainz
 
-Set `LISTENBRAINZ_USER_TOKEN` (from <https://listenbrainz.org/profile/>) to mix in collaborative-filter recommendations. Unset, it's skipped silently.
-
-### Optional: Last.fm
-
-Set `LASTFM_API_KEY` (free, register at <https://www.last.fm/api/account/create>) to mix in stylistically-similar discoveries from Last.fm's similarity graph. Unset, it's skipped silently.
+Set `LISTENBRAINZ_USER_TOKEN` (from <https://listenbrainz.org/profile/>) to mix in your weekly collaborative-filter playlists plus LB Radio discoveries (tracks by artists similar to ones you play). Unset, it's skipped silently.
 
 ### Optional: Ban artists
 
@@ -78,10 +74,11 @@ Drop specific artists from every song source by listing them in `banned-artists.
 
 ```toml
 names = ["Musiscape", "HUNTR/X"]   # case-insensitive match on artist name
+contains = ["disney"]               # case-insensitive match on any part of the name
 ids   = []                          # exact Spotify artist ids, for ambiguous names
 ```
 
-A track is excluded if **any** of its credited artists matches. The file is optional — remove it (or empty both lists) to ban nothing. It's checked into the repo, so the scheduled run picks it up automatically (no secret needed).
+A track is excluded if **any** of its credited artists matches. The file is optional — remove it (or empty all lists) to ban nothing. It's checked into the repo, so the scheduled run picks it up automatically (no secret needed).
 
 ## Tests
 
