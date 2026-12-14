@@ -3,9 +3,8 @@
 GitHub Actions' scheduled workflows are unreliable (often 2–5h late under load). This Worker fires
 the `daily-drive.yml` workflow on time via `workflow_dispatch`.
 
-- **Schedule:** `0 11 * * *` UTC (configured in [`wrangler.toml`](wrangler.toml)) — 6am EST / 7am EDT.
-  Workers cron is UTC-only; the ET fire time shifts by 1h across DST. For exact 6am ET year-round,
-  use `crons = ["0 10 * * *", "0 11 * * *"]` — the workflow's `concurrency` group lets the dup run no-op.
+- **Schedule:** `45 11 * * mon-fri` and `30 14 * * sat,sun` UTC (configured in [`wrangler.toml`](wrangler.toml)) — weekdays 6:45am EST / 7:45am EDT.
+  Workers cron is UTC-only, so each time must land after Up First publishes in both EST and EDT.
 - **Cost:** Free tier. One request per day is well under the 100k/day Workers free limit.
 
 ## One-time setup
