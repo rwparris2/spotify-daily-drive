@@ -51,6 +51,14 @@ describe('isTrackBanned', () => {
     expect(isTrackBanned(track, banned)).toBe(true);
   });
 
+  it('matches a contains entry anywhere in the artist name', () => {
+    const banned = createBannedArtists({ contains: ['disney'] });
+    expect(
+      isTrackBanned(makeTrack('t5', [{ name: 'Lumi Pollack' }, { name: 'Disney Junior' }]), banned),
+    ).toBe(true);
+    expect(isTrackBanned(makeTrack('t6', [{ name: 'Lumi Pollack' }]), banned)).toBe(false);
+  });
+
   it('matches by Spotify artist id even when the name differs', () => {
     const banned = createBannedArtists({ ids: ['abc123'] });
     const track = makeTrack('t4', [{ name: 'Renamed Artist', id: 'abc123' }]);

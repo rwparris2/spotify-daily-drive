@@ -1,12 +1,14 @@
 # Artists banned from the Daily Drive playlist.
 #
 # Any track with a matching artist is dropped from every song source — your
-# playlists, top/recently-played/saved tracks, ListenBrainz, and Last.fm.
+# playlists, top/recently-played/saved tracks, and ListenBrainz.
 #
-#   names — case-insensitive, whitespace-trimmed match on the artist's name.
-#   ids   — exact Spotify artist id match; use when names are ambiguous.
+#   names    — case-insensitive, whitespace-trimmed match on the artist's name.
+#   contains — case-insensitive match on any part of the artist's name.
+#   ids      — exact Spotify artist id match; use when names are ambiguous.
 #
 # A track is banned if ANY of its credited artists matches. This file is
-# optional: delete it (or empty both lists) to ban nothing.
-names = ["Musiscape", "HUNTR/X", "Nickelback", "The Charlie Daniels Band", "Grateful Dead"]
+# optional: delete it (or empty all lists) to ban nothing.
+names = ["Musiscape", "HUNTR/X", "HUNTR", "Livvi", "Nickelback", "The Charlie Daniels Band", "Grateful Dead"]
+contains = ["disney"]
 ids = []

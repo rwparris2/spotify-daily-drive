@@ -6,6 +6,7 @@ import type { SourcedTrack } from './DailyDrivePlaylistItem.js';
 
 export type BannedArtists = {
   names: Set<string>;
+  contains: string[];
   ids: Set<string>;
 };
 
@@ -13,17 +14,27 @@ function normalizeName(name: string): string {
   return name.trim().toLowerCase();
 }
 
-export function createBannedArtists(input: { names?: string[]; ids?: string[] }): BannedArtists {
+export function createBannedArtists(input: {
+  names?: string[];
+  contains?: string[];
+  ids?: string[];
+}): BannedArtists {
   return {
     names: new Set((input.names ?? []).map(normalizeName)),
+    contains: (input.contains ?? []).map(normalizeName).filter(Boolean),
     ids: new Set(input.ids ?? []),
   };
 }
 
 export function isTrackBanned(track: Track, banned: BannedArtists): boolean {
-  return track.artists.some(
-    (artist) => banned.names.has(normalizeName(artist.name)) || banned.ids.has(artist.id),
-  );
+  return track.artists.some((artist) => {
+    const name = normalizeName(artist.name);
+    return (
+      banned.names.has(name) ||
+      banned.contains.some((part) => name.includes(part)) ||
+      banned.ids.has(artist.id)
+    );
+  });
 }
 
 export function filterBannedTracks(
@@ -38,7 +49,7 @@ export function filterBannedTracks(
   return { kept, removed };
 }
 
-type BannedArtistsConfig = { names?: string[]; ids?: string[] };
+type BannedArtistsConfig = { names?: string[]; contains?: string[]; ids?: string[] };
 
 export async function loadBannedArtists(
   configPath: string = BANNED_ARTISTS_CONFIG_PATH,
@@ -53,7 +64,7 @@ export async function loadBannedArtists(
 
   try {
     const config = parse(tomlText) as BannedArtistsConfig;
-    return createBannedArtists({ names: config.names, ids: config.ids });
+    return createBannedArtists(config);
   } catch (e) {
     console.error(`Failed to parse banned-artists config at ${configPath}:`, (e as Error).message);
     return createBannedArtists({});
